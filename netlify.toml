@@ -1,8 +1,22 @@
 [build]
-  command = "npm install --legacy-peer-deps && npm run build"
-  publish = "build"
+  command = "npm ci && npm run build"
+  publish = "dist"
 
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+[build.environment]
+  NODE_VERSION = "22"
+
+# Every page is a prerendered HTML file, so there is no SPA fallback;
+# unknown URLs get dist/404.html automatically.
+
+# Hashed build assets never change, so cache them for a year.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
