@@ -4,10 +4,10 @@ export const en: Strings = {
   meta: {
     homeTitle: 'Suheda Sener · Software & Systems Engineer in Oulu',
     homeDescription:
-      'IT engineering student in Oulu, Finland, building end-to-end systems: sensor data pipelines, real-time monitoring, ML anomaly detection, backends and user interfaces.',
+      'IT engineering student in Oulu, Finland, graduating in May 2027. Experience in software development, IT systems, testing and troubleshooting. Looking for junior roles and traineeships.',
     projectsTitle: 'Projects · Suheda Sener',
     projectsDescription:
-      'Projects by Suheda Sener: Argus forest fire early warning, HELIOS telemetry monitoring, and full-stack, mobile and automation work.',
+      'Projects by Suheda Sener, from a bachelor’s thesis and a hackathon final to web, mobile, backend and automation projects.',
     notFoundTitle: 'Page not found · Suheda Sener',
   },
   nav: { work: 'Work', experience: 'Experience', skills: 'Skills', contact: 'Contact', projects: 'Projects', mainLabel: 'Main' },
@@ -18,21 +18,21 @@ export const en: Strings = {
   hero: {
     hello: 'Hei, I’m',
     role: 'Software & Systems Engineer',
-    lead: 'I’m an IT engineering student in Oulu who builds end-to-end systems: sensor data pipelines, real-time monitoring, ML anomaly detection, and the backends and interfaces around them.',
-    status: 'Open to junior roles · Oulu, Finland',
-    sayHello: 'Say hello',
+    lead: 'I study IT engineering in Oulu and graduate in May 2027. I’ve worked on web and mobile apps, backend services and IoT projects, and I’ve tracked down problems in a live production system. I like understanding how a whole system fits together, not just my own part of it.',
+    status: 'Looking for junior roles and traineeships · Oulu, Finland',
+    sayHello: 'Get in touch',
     avatarAlt: 'Illustration of Suheda waving',
   },
   about: {
     eyebrow: 'About',
-    title: 'Sensors, data, models and the screens people use',
+    title: 'A bit about me',
     paragraphs: [
-      'I build systems from end to end: sensor nodes and data pipelines, real-time monitoring, machine-learning anomaly detection, and the backends and user interfaces that tie them together.',
-      'I switched to IT from Metallurgical Engineering when I noticed I could spend hours solving problems and building tools without noticing the time pass. During my studies I also took part in a cross-university Erasmus+ project in the Netherlands.',
-      'I’m looking for junior roles in software development, systems, test automation and integration in Finland.',
+      'I like working on the parts of a system that have to work together: hardware and sensors, the data they produce, the services that process it, and the screens people actually use. Most of my projects have touched several of these at once.',
+      'I started out studying metallurgical engineering. I switched to IT when I noticed I could spend hours solving problems and building small tools without noticing the time pass. During my studies I also took part in a cross-university Erasmus+ project in the Netherlands.',
+      'Right now I’m looking for a junior role or traineeship in Finland. I’m interested in software development, IT systems, testing and QA, integrations and technical support, and I’m happy to learn whatever the job needs.',
     ],
     educationLabel: 'Education',
-    degree: 'B.Eng. in Information Technologies',
+    degree: 'Bachelor of Engineering in Information Technologies',
     school: 'Oulu University of Applied Sciences',
     graduation: 'Graduating May 2027',
     gpa: 'GPA 4.97 / 5',
@@ -41,14 +41,14 @@ export const en: Strings = {
     languagesLabel: 'Languages',
     languages: [
       { name: 'English', level: 'fluent' },
-      { name: 'Finnish', level: 'intermediate, B1' },
+      { name: 'Finnish', level: 'intermediate (B1)' },
       { name: 'Turkish', level: 'native' },
     ],
   },
   work: {
     eyebrow: 'Selected work',
-    title: 'Systems I’ve built',
-    intro: 'Two projects that show how I work across hardware, data, models and interfaces.',
+    title: 'Two projects I learned the most from',
+    intro: 'Both combine hardware, data and software, so they show how I approach a problem from start to finish.',
     problem: 'Problem',
     built: 'What I built',
     stack: 'Stack',
@@ -56,7 +56,7 @@ export const en: Strings = {
     role: 'My role',
     readMore: 'Read the case study',
     moreTitle: 'More projects',
-    allProjects: 'See all projects with screenshots',
+    allProjects: 'See all projects',
     inProgress: 'In progress',
   },
   experience: {
@@ -70,17 +70,17 @@ export const en: Strings = {
         start: '2026-02',
         end: '2026-04',
         description:
-          'Diagnosed recurring Nextcloud backup failures by tracing root causes in the live production environment, and evaluated potential fixes with the team, weighing reliability and production impact.',
-        tags: ['Nextcloud', 'Root-cause analysis', 'Production systems'],
+          'Investigated recurring Nextcloud backup failures in a production environment and traced them to their root causes. Worked with the team to evaluate possible fixes, weighing reliability and the impact on production.',
+        tags: ['Nextcloud', 'Troubleshooting', 'Production systems'],
       },
       {
-        role: 'Full-Stack Developer',
+        role: 'Full-Stack Developer Intern',
         company: 'Wasala Oy',
         period: 'Jan 2026 – Apr 2026',
         start: '2026-01',
         end: '2026-04',
         description:
-          'Built the Node.js/Express backend of Autotori, a vehicle listing aggregator: data ingestion, normalization and REST APIs. Implemented search, filtering and AI-assisted features in React/Vite, working in a Scrum team.',
+          'Developed backend functionality for Autotori, a vehicle listing aggregator, with Node.js and Express: data ingestion, normalization and REST APIs. Also implemented search, filtering and AI-assisted features in the React/Vite app as part of a Scrum team.',
         tags: ['Node.js', 'Express', 'REST APIs', 'React', 'Vite', 'Scrum'],
       },
       {
@@ -90,14 +90,14 @@ export const en: Strings = {
         start: '2025-10',
         end: '2026-01',
         description:
-          'Built features, including LLM-powered functionality, for cross-platform React Native apps in an agile team.',
+          'Developed features for cross-platform React Native apps, including functionality that uses large language models (LLMs), in an agile team.',
         tags: ['React Native', 'LLM integration', 'Agile'],
       },
     ],
   },
   skills: {
     eyebrow: 'Skills',
-    title: 'What I work with',
+    title: 'Skills and tools',
     groups: [
       { title: 'Systems & IoT', items: ['MQTT', 'ESP32', 'Real-time telemetry', 'Simulation', 'Linux', 'Wireshark'] },
       {
@@ -111,15 +111,24 @@ export const en: Strings = {
       },
       { title: 'Frontend', items: ['React', 'React Native', 'Next.js', 'Qt/QML', 'Tailwind CSS', 'Figma'] },
       {
-        title: 'Cloud & ML',
-        items: ['Azure', 'Render', 'Cloudflare', 'Random Forest', 'Anomaly detection', 'LLM integration'],
+        title: 'Cloud, AI & ML',
+        items: [
+          'Azure',
+          'Render',
+          'Cloudflare',
+          'Machine learning (Random Forest)',
+          'Anomaly detection',
+          'LLM integration',
+          'Prompt design',
+          'AI-assisted development',
+        ],
       },
     ],
   },
   contact: {
     eyebrow: 'Contact',
-    title: 'Say hello',
-    text: 'Hiring for a junior software, systems, test automation or integration role? Or just want to talk about a project? Send me an email or message me on LinkedIn.',
+    title: 'Get in touch',
+    text: 'If you’re hiring a junior or trainee for software development, IT systems, testing or support, or you’d just like to talk about a project, I’d be glad to hear from you. You can email me or send a message on LinkedIn.',
     emailLabel: 'Email',
     copy: 'Copy',
     copied: 'Copied',
@@ -128,7 +137,7 @@ export const en: Strings = {
   },
   projectsPage: {
     title: 'Projects',
-    intro: 'From my bachelor’s thesis and a hackathon final to school, team and personal projects.',
+    intro: 'My bachelor’s thesis, a hackathon final, and the school, team and personal projects I’ve worked on along the way.',
   },
   detail: {
     back: 'All projects',
@@ -143,7 +152,7 @@ export const en: Strings = {
     text: 'The page you’re looking for doesn’t exist or has moved.',
     home: 'Back to the home page',
   },
-  footer: { built: 'Built with React and Vite, prerendered to static HTML.', source: 'Source on GitHub' },
+  footer: { built: 'Built with React and Vite', source: 'Source on GitHub' },
 };
 
 export const enProjects: Record<string, ProjectText> = {
@@ -151,23 +160,28 @@ export const enProjects: Record<string, ProjectText> = {
     tagline: 'Forest fire early-warning system',
     context: 'Bachelor’s thesis, 2026 · co-authored with Seraj Shekh',
     summary:
-      'Combines ESP32 sensor nodes with open environmental data, detects anomalies with a Random Forest model and explains alerts with an LLM.',
+      'An early-warning system that combines ground sensors with open weather and fire data, flags unusual conditions with a Random Forest model, and uses an LLM to explain alerts in plain language.',
     problem:
-      'Spot early signs of forest fire risk by combining readings from sensors on the ground with open environmental data, and turn what the system detects into alerts people can act on.',
+      'The warning signs of forest fire risk are spread across different sources. We wanted to combine sensor readings from the ground with open environmental data and turn them into alerts people can actually act on.',
     built: [
-      'ESP32 sensor nodes and open data (EFFIS, FMI Open Data API) feeding a data pipeline',
-      'A Random Forest anomaly detector on environmental time-series data',
-      'A FastAPI and PostgreSQL backend',
-      'A real-time monitoring dashboard',
-      'LLM-assisted alert interpretation via the OpenAI API',
+      'ESP32 sensor nodes measuring temperature, humidity and gas, with MicroPython firmware and a Raspberry Pi 5 as the gateway',
+      'A data pipeline combining the sensor readings with open data from EFFIS and the Finnish Meteorological Institute (FMI)',
+      'A Random Forest model trained on more than 15,000 EFFIS fire detections and FMI weather data',
+      'A FastAPI and PostgreSQL backend, and a React dashboard with a risk map of Finland’s regions',
+      'Alerts in Finnish and English, explained by an LLM through the OpenAI API',
     ],
-    // TODO(Suheda): add "My role" (which parts you built) and a "Result" (e.g. evaluation outcome).
+    // CHECK(Suheda): confirm how you and Seraj split the work.
+    role: [
+      'I built and wired the ESP32 sensor nodes and wrote their MicroPython firmware. Seraj and I designed the system together and co-wrote the thesis.',
+    ],
+    // CHECK(Suheda): confirm the prototype ran from sensors to dashboard.
+    result: 'Completed as my bachelor’s thesis at OAMK in 2026, with a working prototype from the sensors to the dashboard.',
   },
   helios: {
     tagline: 'Telemetry monitoring & simulation system',
     context: 'Qtathon 2025 · finalist',
     summary:
-      'Real-time spacesuit telemetry over MQTT with automated safety alerts, plus a simulator that tests the alert logic without hardware.',
+      'A monitoring app for spacesuit telemetry that raises safety alerts in real time, with a built-in simulator so the alerts can be tested without real hardware.',
     problem:
       'Safety alerts for a spacesuit have to work every time, but you can’t wait for real hardware or real emergencies to test them.',
     built: [
@@ -177,9 +191,9 @@ export const enProjects: Record<string, ProjectText> = {
       'Mission planning and task tracking',
     ],
     role: [
-      'Implemented telemetry processing, the simulator and the MQTT integration',
-      'Built mission and task management and the alert handling',
-      'Designed the QML/Qt UI components and visualizations',
+      'I implemented the telemetry processing, the simulator and the MQTT integration',
+      'I built the mission and task management and the alert handling',
+      'I designed the Qt/QML interface components and visualizations',
     ],
     result: 'Finalist at Qtathon 2025: top 10 of about 200 teams.',
   },
@@ -187,7 +201,7 @@ export const enProjects: Record<string, ProjectText> = {
     tagline: 'Escape room platform',
     context: 'Erasmus+ project with students from the Netherlands',
     summary:
-      'A tablet check-in app and a social mobile app for escape rooms, with a simulator standing in for the room hardware.',
+      'A tablet app for escape room staff to check players in, and a social mobile app for players. A simulator stood in for the room’s real hardware.',
     problem:
       'Escape rooms need on-site check-in, live puzzle monitoring and booking management, and the team had to build it without the physical room hardware.',
     built: [
@@ -198,7 +212,7 @@ export const enProjects: Record<string, ProjectText> = {
       'Company-side management for rooms, scheduling, profiles and subscriptions',
     ],
     role: [
-      'Backend developer (part-time): features for games, players and bookings, keeping bookings valid and data consistent with the apps',
+      'Backend developer (part-time): built features for games, players and bookings, and made sure bookings stayed valid and data stayed consistent across the apps',
       'Implemented company registration, room management and scheduling',
       'Worked on the Firebase integration that simulates the hardware for the tablet app',
       'Helped set up the Docker containers',
@@ -226,9 +240,9 @@ export const enProjects: Record<string, ProjectText> = {
     result: 'Deployed and live on Azure.',
   },
   matchnplay: {
-    tagline: 'Sports matchmaking platform',
+    tagline: 'App for finding games and teammates',
     context: 'Personal project, in progress',
-    summary: 'A backend for organising games, forming teams and chatting with other players.',
+    summary: 'A backend for organising casual games, forming teams and chatting with other players.',
     problem: 'Players need an easy way to find games and teammates.',
     built: [
       'OTP-based sign-in with email verification (in progress)',
@@ -237,7 +251,7 @@ export const enProjects: Record<string, ProjectText> = {
       'Dockerized backend and database, with Redis caching',
     ],
     role: [
-      'Started the project on my own after noticing the need',
+      'I started this project on my own after noticing how hard it can be to find people to play with',
       'Designing the backend architecture and database schema',
       'Implementing authentication, game and team logic, and messaging',
     ],
@@ -246,13 +260,16 @@ export const enProjects: Record<string, ProjectText> = {
     tagline: 'Job listing automation',
     context: 'Personal project',
     summary: 'A Puppeteer tool that collects job listings from Duunitori and saves them as JSON, on a daily schedule.',
-    problem: 'Get Duunitori job listings as structured data, as if from an API, and keep them up to date automatically.',
+    problem:
+      'I wanted Duunitori’s job listings as structured data, the way an API would provide them, and kept up to date automatically.',
     built: [
       'Puppeteer scripts that extract job title, company and details',
       'JSON export of the parsed data',
       'Robust selectors with fallbacks for when the page structure changes',
       'Daily runs with Windows Task Scheduler',
     ],
+    // CHECK(Suheda): confirm you built it alone.
+    role: ['Solo project: I designed and built it myself'],
   },
   tastopia: {
     tagline: 'Recipe sharing web app',
@@ -282,6 +299,8 @@ export const enProjects: Record<string, ProjectText> = {
       'Randomized daily quotes and a configurable recipient list',
       'Handling of Twilio API rate limits',
     ],
+    // CHECK(Suheda): confirm you built it alone.
+    role: ['Solo project: I designed and built it myself'],
   },
   portfolio: {
     tagline: 'Personal website',
@@ -294,5 +313,6 @@ export const enProjects: Record<string, ProjectText> = {
       'Light and dark themes, and motion that respects reduced-motion settings',
       'Per-page titles, descriptions and Open Graph tags, plus a sitemap',
     ],
+    role: ['I designed and built the site myself'],
   },
 };

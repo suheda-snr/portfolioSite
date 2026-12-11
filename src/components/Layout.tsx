@@ -76,7 +76,7 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
       <footer className="site-footer">
         <div className="container footer-inner">
           <p>
-            © {new Date().getFullYear()} {site.name} · {t.footer.built}{' '}
+            © {new Date().getFullYear()} {site.name} · {t.footer.built} ·{' '}
             <a href={site.repo} target="_blank" rel="noopener noreferrer">
               {t.footer.source}
             </a>

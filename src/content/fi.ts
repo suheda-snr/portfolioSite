@@ -5,12 +5,12 @@ import type { ProjectText, Strings } from './types';
 
 export const fi: Strings = {
   meta: {
-    homeTitle: 'Suheda Sener · Ohjelmisto- ja järjestelmäkehittäjä, Oulu',
+    homeTitle: 'Suheda Sener · Ohjelmisto- ja järjestelmäinsinööri, Oulu',
     homeDescription:
-      'Tietotekniikan insinööriopiskelija Oulusta. Rakennan kokonaisia järjestelmiä: anturidatan käsittelyä, reaaliaikaista valvontaa, koneoppimiseen perustuvaa poikkeamien tunnistusta, taustajärjestelmiä ja käyttöliittymiä.',
+      'Tietotekniikan insinööriopiskelija Oulusta, valmistun toukokuussa 2027. Kokemusta ohjelmistokehityksestä, IT-järjestelmistä, testauksesta ja vianselvityksestä. Etsin junioritehtäviä ja harjoittelupaikkoja.',
     projectsTitle: 'Projektit · Suheda Sener',
     projectsDescription:
-      'Suheda Senerin projekteja: Argus-metsäpalojen varhaisvaroitusjärjestelmä, HELIOS-telemetriavalvonta sekä full-stack-, mobiili- ja automaatioprojekteja.',
+      'Suheda Senerin projekteja: opinnäytetyö, hackathonin finaali sekä verkko-, mobiili-, backend- ja automaatioprojekteja.',
     notFoundTitle: 'Sivua ei löytynyt · Suheda Sener',
   },
   nav: { work: 'Työt', experience: 'Kokemus', skills: 'Osaaminen', contact: 'Yhteystiedot', projects: 'Projektit', mainLabel: 'Päävalikko' },
@@ -20,21 +20,23 @@ export const fi: Strings = {
   cv: 'Lataa CV',
   hero: {
     hello: 'Hei, olen',
-    role: 'Ohjelmisto- ja järjestelmäkehittäjä',
-    lead: 'Olen tietotekniikan insinööriopiskelija Oulusta. Rakennan kokonaisia järjestelmiä: anturidatan käsittelyä, reaaliaikaista valvontaa, koneoppimiseen perustuvaa poikkeamien tunnistusta sekä niihin liittyviä taustajärjestelmiä ja käyttöliittymiä.',
-    status: 'Avoin junioritehtäville · Oulu',
+    role: 'Ohjelmisto- ja järjestelmäinsinööri',
+    lead: 'Opiskelen tietotekniikkaa Oulussa ja valmistun toukokuussa 2027. Olen tehnyt verkko- ja mobiilisovelluksia, taustajärjestelmiä ja IoT-projekteja, ja selvittänyt vikoja myös tuotannossa olevasta järjestelmästä. Haluan ymmärtää, miten koko järjestelmä toimii, en vain omaa osaani siitä.',
+    status: 'Etsin junioritehtäviä ja harjoittelupaikkoja · Oulu',
     sayHello: 'Ota yhteyttä',
     avatarAlt: 'Piirroskuva Suhedasta vilkuttamassa',
   },
   about: {
     eyebrow: 'Minusta',
-    title: 'Anturit, data, mallit ja käyttöliittymät',
+    title: 'Vähän minusta',
     paragraphs: [
-      'Rakennan järjestelmiä alusta loppuun: anturisolmuja ja dataputkia, reaaliaikaista valvontaa, koneoppimiseen perustuvaa poikkeamien tunnistusta sekä taustajärjestelmiä ja käyttöliittymiä, jotka yhdistävät kaiken.',
-      'Vaihdoin IT-alalle metallurgiainsinöörin opinnoista, kun huomasin voivani viettää tunteja ongelmia ratkoen ja työkaluja rakentaen huomaamatta ajan kulumista. Opintojeni aikana osallistuin myös korkeakoulujen yhteiseen Erasmus+ -projektiin Alankomaissa.',
-      'Etsin junioritehtäviä ohjelmistokehityksen, järjestelmien, testiautomaation ja integraatioiden parista Suomessa.',
+      'Pidän työstä, jossa järjestelmän eri osien täytyy toimia yhdessä: laitteet ja anturit, niiden tuottama data, sitä käsittelevät palvelut ja käyttöliittymät, joita ihmiset oikeasti käyttävät. Useimmissa projekteissani olen tehnyt montaa näistä samaan aikaan.',
+      'Opiskelin alun perin metallurgiaa. Vaihdoin IT-alalle, kun huomasin, että pystyin ratkomaan ongelmia ja rakentamaan pieniä työkaluja tuntikausia huomaamatta ajan kulumista. Opintojeni aikana osallistuin myös korkeakoulujen yhteiseen Erasmus+ -projektiin Alankomaissa.',
+      'Etsin nyt junioritehtävää tai harjoittelupaikkaa Suomesta. Minua kiinnostavat ohjelmistokehitys, IT-järjestelmät, testaus ja laadunvarmistus, integraatiot sekä tekninen tuki, ja opettelen mielelläni sen, mitä työ vaatii.',
     ],
     educationLabel: 'Koulutus',
+    // CHECK(Suheda): use the exact degree name from your study records
+    // (OAMK's Finnish name for the programme may be "tieto- ja viestintätekniikka").
     degree: 'Insinööri (AMK), tietotekniikka',
     school: 'Oulun ammattikorkeakoulu',
     graduation: 'Valmistun toukokuussa 2027',
@@ -44,14 +46,14 @@ export const fi: Strings = {
     languagesLabel: 'Kielet',
     languages: [
       { name: 'Englanti', level: 'sujuva' },
-      { name: 'Suomi', level: 'keskitaso, B1' },
+      { name: 'Suomi', level: 'keskitaso (B1)' },
       { name: 'Turkki', level: 'äidinkieli' },
     ],
   },
   work: {
-    eyebrow: 'Valitut työt',
-    title: 'Järjestelmiä, joita olen rakentanut',
-    intro: 'Kaksi projektia, jotka näyttävät, miten työskentelen laitteiston, datan, mallien ja käyttöliittymien parissa.',
+    eyebrow: 'Poimintoja töistäni',
+    title: 'Kaksi projektia, joista opin eniten',
+    intro: 'Molemmissa yhdistyvät laitteisto, data ja ohjelmisto, joten niistä näkee, miten lähden ratkaisemaan ongelmaa alusta loppuun.',
     problem: 'Ongelma',
     built: 'Mitä rakensin',
     stack: 'Teknologiat',
@@ -59,7 +61,7 @@ export const fi: Strings = {
     role: 'Roolini',
     readMore: 'Lue lisää',
     moreTitle: 'Muita projekteja',
-    allProjects: 'Kaikki projektit kuvineen',
+    allProjects: 'Kaikki projektit',
     inProgress: 'Kesken',
   },
   experience: {
@@ -73,56 +75,65 @@ export const fi: Strings = {
         start: '2026-02',
         end: '2026-04',
         description:
-          'Selvitin toistuvien Nextcloud-varmuuskopiointivirheiden juurisyitä tuotantoympäristössä ja arvioin mahdollisia korjauksia tiimin kanssa luotettavuuden ja tuotantovaikutusten kannalta.',
-        tags: ['Nextcloud', 'Juurisyyanalyysi', 'Tuotantojärjestelmät'],
+          'Selvitin tuotantoympäristössä toistuvia Nextcloud-varmuuskopioinnin virheitä ja jäljitin niiden juurisyyt. Arvioin tiimin kanssa mahdollisia korjauksia luotettavuuden ja tuotantoon kohdistuvien vaikutusten kannalta.',
+        tags: ['Nextcloud', 'Vianselvitys', 'Tuotantojärjestelmät'],
       },
       {
-        role: 'Full-stack-kehittäjä',
+        role: 'Full-stack-kehittäjä, harjoittelija',
         company: 'Wasala Oy',
         period: '1/2026 – 4/2026',
         start: '2026-01',
         end: '2026-04',
         description:
-          'Rakensin Autotorin, ajoneuvoilmoituksia kokoavan palvelun, Node.js/Express-taustajärjestelmän: datan sisäänluku, normalisointi ja REST-rajapinnat. Toteutin haun, suodatuksen ja tekoälyavusteisia ominaisuuksia React/Vite-sovellukseen Scrum-tiimissä.',
+          'Kehitin Node.js- ja Express-taustatoimintoja Autotoriin, ajoneuvoilmoituksia kokoavaan palveluun: datan sisäänluku, normalisointi ja REST-rajapinnat. Toteutin myös haun, suodatuksen ja tekoälyavusteisia toimintoja React/Vite-sovellukseen osana Scrum-tiimiä.',
         tags: ['Node.js', 'Express', 'REST-rajapinnat', 'React', 'Vite', 'Scrum'],
       },
       {
-        role: 'Full-stack-kehittäjäharjoittelija',
+        role: 'Full-stack-kehittäjä, harjoittelija',
         company: 'The Zimba Company Oy',
         period: '10/2025 – 1/2026',
         start: '2025-10',
         end: '2026-01',
         description:
-          'Rakensin ominaisuuksia, myös LLM-pohjaisia toimintoja, monialustaisiin React Native -sovelluksiin ketterässä tiimissä.',
+          'Kehitin ominaisuuksia monialustaisiin React Native -sovelluksiin, myös suuria kielimalleja (LLM) hyödyntäviä toimintoja, ketterässä tiimissä.',
         tags: ['React Native', 'LLM-integraatio', 'Ketterä kehitys'],
       },
     ],
   },
   skills: {
     eyebrow: 'Osaaminen',
-    title: 'Työkaluni',
+    title: 'Osaaminen ja työkalut',
     groups: [
-      { title: 'Järjestelmät & IoT', items: ['MQTT', 'ESP32', 'Reaaliaikainen telemetria', 'Simulointi', 'Linux', 'Wireshark'] },
+      { title: 'Järjestelmät ja IoT', items: ['MQTT', 'ESP32', 'Reaaliaikainen telemetria', 'Simulointi', 'Linux', 'Wireshark'] },
       {
-        title: 'Testaus & DevOps',
+        title: 'Testaus ja DevOps',
         items: ['Automaatio- ja integraatiotestaus', 'Postman', 'Puppeteer', 'CI/CD', 'GitHub Actions', 'Git'],
       },
       { title: 'Ohjelmointikielet', items: ['Python', 'JavaScript', 'TypeScript', 'Java', 'Kotlin'] },
       {
-        title: 'Backend & data',
+        title: 'Backend ja data',
         items: ['Node.js', 'Express', 'FastAPI', 'Spring Boot', 'REST-rajapinnat', 'PostgreSQL', 'MySQL', 'MongoDB'],
       },
       { title: 'Frontend', items: ['React', 'React Native', 'Next.js', 'Qt/QML', 'Tailwind CSS', 'Figma'] },
       {
-        title: 'Pilvi & koneoppiminen',
-        items: ['Azure', 'Render', 'Cloudflare', 'Random Forest', 'Poikkeamien tunnistus', 'LLM-integraatio'],
+        title: 'Pilvi, tekoäly ja koneoppiminen',
+        items: [
+          'Azure',
+          'Render',
+          'Cloudflare',
+          'Koneoppiminen (Random Forest)',
+          'Poikkeamien tunnistus',
+          'LLM-integraatio',
+          'Kehotteiden suunnittelu',
+          'Tekoälyavusteinen kehitys',
+        ],
       },
     ],
   },
   contact: {
     eyebrow: 'Yhteystiedot',
-    title: 'Sano hei',
-    text: 'Etsitkö juniorikehittäjää ohjelmistojen, järjestelmien, testiautomaation tai integraatioiden pariin? Tai haluatko jutella projektista? Lähetä sähköpostia tai viesti LinkedInissä.',
+    title: 'Ota yhteyttä',
+    text: 'Jos haet tiimiisi junioria tai harjoittelijaa ohjelmistokehityksen, IT-järjestelmien, testauksen tai tuen tehtäviin, tai haluat vain jutella projektista, kuulen sinusta mielelläni. Voit lähettää sähköpostia tai viestin LinkedInissä.',
     emailLabel: 'Sähköposti',
     copy: 'Kopioi',
     copied: 'Kopioitu',
@@ -131,7 +142,7 @@ export const fi: Strings = {
   },
   projectsPage: {
     title: 'Projektit',
-    intro: 'Opinnäytetyöstä ja hackathonin finaalista koulu-, tiimi- ja omiin projekteihin.',
+    intro: 'Opinnäytetyöni, hackathonin finaali sekä matkan varrella tehdyt koulu-, tiimi- ja omat projektit.',
   },
   detail: {
     back: 'Kaikki projektit',
@@ -146,7 +157,7 @@ export const fi: Strings = {
     text: 'Etsimääsi sivua ei ole olemassa tai se on siirretty.',
     home: 'Takaisin etusivulle',
   },
-  footer: { built: 'Tehty Reactilla ja Vitellä, valmiiksi renderöity staattiseksi HTML:ksi.', source: 'Lähdekoodi GitHubissa' },
+  footer: { built: 'Tehty Reactilla ja Vitellä', source: 'Lähdekoodi GitHubissa' },
 };
 
 export const fiProjects: Record<string, ProjectText> = {
@@ -154,22 +165,29 @@ export const fiProjects: Record<string, ProjectText> = {
     tagline: 'Metsäpalojen varhaisvaroitusjärjestelmä',
     context: 'Opinnäytetyö, 2026 · yhdessä Seraj Shekhin kanssa',
     summary:
-      'Yhdistää ESP32-anturisolmut avoimeen ympäristödataan, tunnistaa poikkeamat Random Forest -mallilla ja selittää hälytykset LLM:n avulla.',
+      'Varhaisvaroitusjärjestelmä, joka yhdistää maastoon sijoitettujen antureiden mittaukset avoimeen sää- ja paloaineistoon, tunnistaa poikkeavat olosuhteet Random Forest -mallilla ja selittää hälytykset selkeästi kielimallin avulla.',
     problem:
-      'Tunnistaa metsäpaloriskin varhaiset merkit yhdistämällä maastossa olevien antureiden mittaukset avoimeen ympäristödataan ja muuttaa havainnot hälytyksiksi, joiden perusteella voi toimia.',
+      'Metsäpaloriskin varoitusmerkit ovat hajallaan eri lähteissä. Halusimme yhdistää maastosta kerätyt anturimittaukset avoimeen ympäristödataan ja tehdä niistä hälytyksiä, joiden perusteella voi oikeasti toimia.',
     built: [
-      'ESP32-anturisolmut ja avoin data (EFFIS, Ilmatieteen laitoksen avoin data) syöttävät dataputkea',
-      'Random Forest -poikkeamantunnistin ympäristön aikasarjadatalle',
-      'FastAPI- ja PostgreSQL-taustajärjestelmä',
-      'Reaaliaikainen valvontanäkymä',
-      'LLM-avusteinen hälytysten tulkinta OpenAI API:n kautta',
+      'ESP32-anturisolmut, jotka mittaavat lämpötilaa, kosteutta ja kaasuja, MicroPython-ohjelmisto sekä Raspberry Pi 5 yhdyskäytävänä',
+      'Dataputki, joka yhdistää anturidatan EFFISin ja Ilmatieteen laitoksen avoimeen dataan',
+      'Random Forest -malli, joka on opetettu yli 15 000 EFFIS-palohavainnolla ja Ilmatieteen laitoksen säädatalla',
+      'FastAPI- ja PostgreSQL-taustajärjestelmä sekä React-näkymä, jossa on Suomen maakuntien riskikartta',
+      'Suomen- ja englanninkieliset hälytykset, jotka kielimalli selittää OpenAI API:n avulla',
     ],
+    // CHECK(Suheda): confirm how you and Seraj split the work.
+    role: [
+      'Rakensin ja kytkin ESP32-anturisolmut ja kirjoitin niiden MicroPython-ohjelmiston. Suunnittelimme järjestelmän ja kirjoitimme opinnäytetyön yhdessä Serajin kanssa.',
+    ],
+    // CHECK(Suheda): confirm the prototype ran from sensors to dashboard.
+    result:
+      'Valmistui opinnäytetyönäni Oulun ammattikorkeakoulussa vuonna 2026. Tuloksena toimiva prototyyppi antureista valvontanäkymään asti.',
   },
   helios: {
     tagline: 'Telemetrian valvonta- ja simulointijärjestelmä',
     context: 'Qtathon 2025 · finalisti',
     summary:
-      'Avaruuspuvun reaaliaikainen telemetria MQTT:n yli automaattisine turvallisuushälytyksineen sekä simulaattori, jolla hälytyslogiikkaa testataan ilman laitteistoa.',
+      'Avaruuspuvun telemetriaa valvova sovellus, joka antaa turvallisuushälytyksiä reaaliajassa. Sisäänrakennetulla simulaattorilla hälytyksiä voi testata ilman oikeaa laitteistoa.',
     problem:
       'Avaruuspuvun turvallisuushälytysten täytyy toimia aina, mutta niiden testaamiseksi ei voi odottaa oikeaa laitteistoa tai oikeita hätätilanteita.',
     built: [
@@ -188,7 +206,8 @@ export const fiProjects: Record<string, ProjectText> = {
   'x-it': {
     tagline: 'Pakohuonealusta',
     context: 'Erasmus+ -projekti alankomaalaisten opiskelijoiden kanssa',
-    summary: 'Tablettisovellus check-iniin ja sosiaalinen mobiilisovellus pakohuoneille, laitteisto simuloituna.',
+    summary:
+      'Tablettisovellus pakohuoneen henkilökunnalle pelaajien check-iniin ja sosiaalinen mobiilisovellus pelaajille. Huoneen oikea laitteisto korvattiin simulaattorilla.',
     problem:
       'Pakohuoneet tarvitsevat paikan päällä tapahtuvan check-inin, pulmien reaaliaikaisen seurannan ja varausten hallinnan, ja tiimin piti rakentaa se ilman fyysistä laitteistoa.',
     built: [
@@ -199,15 +218,15 @@ export const fiProjects: Record<string, ProjectText> = {
       'Yrityspuolen hallinta: huoneet, aikataulut, profiilit ja tilaukset',
     ],
     role: [
-      'Backend-kehittäjä (osa-aikaisesti): pelien, pelaajien ja varausten toiminnot, varausten oikeellisuus ja datan johdonmukaisuus',
+      'Backend-kehittäjä (osa-aikaisesti): toteutin pelien, pelaajien ja varausten toiminnot ja huolehdin, että varaukset pysyivät oikeina ja data yhtenäisenä sovellusten välillä',
       'Toteutin yritysten rekisteröitymisen, huoneiden hallinnan ja aikataulutuksen',
-      'Työskentelin Firebase-integraation parissa laitteiston simulointia varten',
+      'Osallistuin Firebase-integraatioon, jolla tablettisovelluksen laitteisto simuloitiin',
       'Avustin Docker-konttien käyttöönotossa',
     ],
   },
   nordflix: {
     tagline: 'Full-stack-elokuvasovellus',
-    context: 'Edistyneiden verkkosovellusten kurssi',
+    context: 'Edistyneet verkkosovellukset -kurssi',
     summary:
       'Selaa elokuvia ja sarjoja, kirjoita arvosteluja, tallenna suosikkeja, liity ryhmiin ja katso Finnkinon näytösajat.',
     problem:
@@ -227,9 +246,9 @@ export const fiProjects: Record<string, ProjectText> = {
     result: 'Julkaistu ja käytössä Azuressa.',
   },
   matchnplay: {
-    tagline: 'Urheilun otteluiden sopimisalusta',
+    tagline: 'Sovellus pelien ja pelikavereiden löytämiseen',
     context: 'Oma projekti, kesken',
-    summary: 'Taustajärjestelmä pelien järjestämiseen, joukkueiden muodostamiseen ja pelaajien väliseen viestintään.',
+    summary: 'Taustajärjestelmä, jolla voi järjestää pelejä, muodostaa joukkueita ja jutella muiden pelaajien kanssa.',
     problem: 'Pelaajat tarvitsevat helpon tavan löytää pelejä ja pelikavereita.',
     built: [
       'OTP-pohjainen kirjautuminen sähköpostivahvistuksella (kesken)',
@@ -238,7 +257,7 @@ export const fiProjects: Record<string, ProjectText> = {
       'Docker-ympäristö taustajärjestelmälle ja tietokannalle, Redis-välimuisti',
     ],
     role: [
-      'Aloitin projektin itsenäisesti huomattuani tarpeen',
+      'Aloitin projektin omatoimisesti, kun huomasin, kuinka vaikeaa pelikavereiden löytäminen voi olla',
       'Suunnittelen taustajärjestelmän arkkitehtuurin ja tietokantarakenteen',
       'Toteutan kirjautumisen, peli- ja joukkuelogiikan sekä viestinnän',
     ],
@@ -247,13 +266,16 @@ export const fiProjects: Record<string, ProjectText> = {
     tagline: 'Työpaikkailmoitusten automaatio',
     context: 'Oma projekti',
     summary: 'Puppeteer-työkalu, joka kerää Duunitorin työpaikkailmoitukset JSON-muotoon päivittäin.',
-    problem: 'Saada Duunitorin työpaikkailmoitukset jäsenneltynä datana, kuin rajapinnasta, ja pitää ne ajan tasalla automaattisesti.',
+    problem:
+      'Halusin Duunitorin työpaikkailmoitukset jäsenneltynä datana, samaan tapaan kuin rajapinnasta, ja automaattisesti ajan tasalla.',
     built: [
       'Puppeteer-skriptit, jotka poimivat tehtävänimikkeen, yrityksen ja tiedot',
       'Jäsennetyn datan vienti JSON-muotoon',
       'Kestävät valitsimet ja varalogiikka sivurakenteen muutoksia varten',
       'Päivittäiset ajot Windowsin Task Schedulerilla',
     ],
+    // CHECK(Suheda): confirm you built it alone.
+    role: ['Oma projekti, jonka suunnittelin ja toteutin itse'],
   },
   tastopia: {
     tagline: 'Reseptien jakosovellus',
@@ -283,6 +305,8 @@ export const fiProjects: Record<string, ProjectText> = {
       'Satunnaistetut päivän lainaukset ja muokattava vastaanottajalista',
       'Twilio API:n nopeusrajoitusten käsittely',
     ],
+    // CHECK(Suheda): confirm you built it alone.
+    role: ['Oma projekti, jonka suunnittelin ja toteutin itse'],
   },
   portfolio: {
     tagline: 'Henkilökohtainen verkkosivusto',
@@ -296,5 +320,6 @@ export const fiProjects: Record<string, ProjectText> = {
       'Vaalea ja tumma teema sekä animaatiot, jotka huomioivat vähennetyn liikkeen asetuksen',
       'Sivukohtaiset otsikot, kuvaukset ja Open Graph -tagit sekä sivukartta',
     ],
+    role: ['Suunnittelin ja toteutin sivuston itse'],
   },
 };
