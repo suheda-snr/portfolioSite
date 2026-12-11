@@ -57,14 +57,6 @@ export const projectBases: ProjectBase[] = [
     images: ['nordflix'],
   },
   {
-    id: 'matchnplay',
-    title: 'MatchNPlay',
-    inProgress: true,
-    stack: ['Java', 'Spring Boot', 'Spring Security', 'JWT', 'PostgreSQL', 'Redis', 'Docker', 'Spring Data JPA', 'Swagger'],
-    links: [{ type: 'github', url: 'https://github.com/matchnplay' }],
-    images: ['matchnplay'],
-  },
-  {
     id: 'duunitori-scraper',
     title: 'Duunitori Job Scraper',
     stack: ['Node.js', 'JavaScript', 'Puppeteer'],

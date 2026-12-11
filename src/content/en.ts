@@ -239,23 +239,6 @@ export const enProjects: Record<string, ProjectText> = {
     ],
     result: 'Deployed and live on Azure.',
   },
-  matchnplay: {
-    tagline: 'App for finding games and teammates',
-    context: 'Personal project, in progress',
-    summary: 'A backend for organising casual games, forming teams and chatting with other players.',
-    problem: 'Players need an easy way to find games and teammates.',
-    built: [
-      'OTP-based sign-in with email verification (in progress)',
-      'Game creation and team management',
-      'Chat and feedback',
-      'Dockerized backend and database, with Redis caching',
-    ],
-    role: [
-      'I started this project on my own after noticing how hard it can be to find people to play with',
-      'Designing the backend architecture and database schema',
-      'Implementing authentication, game and team logic, and messaging',
-    ],
-  },
   'duunitori-scraper': {
     tagline: 'Job listing automation',
     context: 'Personal project',

@@ -245,23 +245,6 @@ export const fiProjects: Record<string, ProjectText> = {
     ],
     result: 'Julkaistu ja käytössä Azuressa.',
   },
-  matchnplay: {
-    tagline: 'Sovellus pelien ja pelikavereiden löytämiseen',
-    context: 'Oma projekti, kesken',
-    summary: 'Taustajärjestelmä, jolla voi järjestää pelejä, muodostaa joukkueita ja jutella muiden pelaajien kanssa.',
-    problem: 'Pelaajat tarvitsevat helpon tavan löytää pelejä ja pelikavereita.',
-    built: [
-      'OTP-pohjainen kirjautuminen sähköpostivahvistuksella (kesken)',
-      'Pelien luonti ja joukkueiden hallinta',
-      'Chat ja palaute',
-      'Docker-ympäristö taustajärjestelmälle ja tietokannalle, Redis-välimuisti',
-    ],
-    role: [
-      'Aloitin projektin omatoimisesti, kun huomasin, kuinka vaikeaa pelikavereiden löytäminen voi olla',
-      'Suunnittelen taustajärjestelmän arkkitehtuurin ja tietokantarakenteen',
-      'Toteutan kirjautumisen, peli- ja joukkuelogiikan sekä viestinnän',
-    ],
-  },
   'duunitori-scraper': {
     tagline: 'Työpaikkailmoitusten automaatio',
     context: 'Oma projekti',

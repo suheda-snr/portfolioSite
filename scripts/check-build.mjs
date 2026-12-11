@@ -18,7 +18,7 @@ function htmlFiles(dir) {
 const expectations = {
   'index.html': ['Suheda Sener', 'Software &amp; Systems Engineer', 'Haltian Oy', 'Argus', 'HELIOS', 'GPA 4.97 / 5'],
   'fi/index.html': ['Ohjelmisto- ja järjestelmäinsinööri', 'Haltian Oy', 'Oulun ammattikorkeakoulu'],
-  'projects/index.html': ['NordFlix', 'Tastopia', 'MatchNPlay'],
+  'projects/index.html': ['NordFlix', 'Tastopia', 'Duunitori Job Scraper'],
   'projects/helios/index.html': ['Qtathon 2025', 'MQTT'],
 };
 
