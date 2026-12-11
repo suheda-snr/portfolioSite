@@ -1,0 +1,38 @@
+{
+  "duunitori": {
+    "height": 535,
+    "width": 1200
+  },
+  "helios": {
+    "height": 629,
+    "width": 1200
+  },
+  "helios2": {
+    "height": 626,
+    "width": 1200
+  },
+  "nordflix": {
+    "height": 553,
+    "width": 1200
+  },
+  "portfolio": {
+    "height": 570,
+    "width": 1200
+  },
+  "tastopia": {
+    "height": 539,
+    "width": 1200
+  },
+  "tastopia2": {
+    "height": 489,
+    "width": 1200
+  },
+  "twilio": {
+    "height": 582,
+    "width": 1200
+  },
+  "xit": {
+    "height": 564,
+    "width": 1200
+  }
+}

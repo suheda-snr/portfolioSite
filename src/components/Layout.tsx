@@ -1,63 +1,105 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import { useTranslation } from 'react-i18next';
-import ReactCountryFlag from 'react-country-flag';
-import logo from '../assets/logo.png';
-import '../styles/Layout.css';
+import type { ReactNode } from 'react';
+import { getStrings, pathFor, site, type Lang, type Route } from '../content';
+import { Download, GitHub, Heart, LinkedIn, Mail, Moon, Sun } from './Icons';
 
-const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-    const { t, i18n } = useTranslation();
+function otherLang(lang: Lang): Lang {
+  return lang === 'en' ? 'fi' : 'en';
+}
 
-    const toggleLanguage = () => {
-        const newLang = i18n.language === 'en' ? 'fi' : 'en';
-        i18n.changeLanguage(newLang);
-    };
+export function Layout({ route, children }: { route: Route; children: ReactNode }) {
+  const t = getStrings(route.lang);
+  const home = pathFor({ lang: route.lang, page: 'home' });
+  // On the home page, section links are plain anchors; elsewhere they go back to home.
+  const anchor = (id: string) => (route.page === 'home' ? `#${id}` : `${home}#${id}`);
+  const alt = otherLang(route.lang);
+  const altRoute: Route = route.page === 'notFound' ? { lang: alt, page: 'home' } : { ...route, lang: alt };
+  const projectsPath = pathFor({ lang: route.lang, page: 'projects' });
 
-    return (
-        <>
-            <header className="layoutHeader navbar navbar-expand-lg">
-                <div className="container-fluid">
-                    <Link className="navbar-brand" to="/">
-                        <img src={logo} alt="Logo" className="logo" />
-                    </Link>
-                    <button
-                        className="navbar-toggler custom-toggler"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#navbarNav"
-                        aria-controls="navbarNav"
-                        aria-expanded="false"
-                        aria-label="Toggle navigation"
-                    >
-                        <span className="navbar-toggler-icon"></span>
-                    </button>
-                    <div className="collapse navbar-collapse" id="navbarNav">
-                        <ul className="navbar-nav ms-auto align-items-center gap-3">
-                            <li className="nav-item">
-                                <Link className="nav-link" to="/">{t('nav.home')}</Link>
-                            </li>
-                            <li className="nav-item">
-                                <Link className="nav-link" to="/projects">{t('nav.projects')}</Link>
-                            </li>
-                            {/* <li className="nav-item">
-                                <Link className="nav-link" to="/blogs">{t('nav.blogs')}</Link>
-                            </li> */}
-                            <li className="nav-item">
-                                <button onClick={toggleLanguage} className="language-toggle-button nav-link">
-                                    <ReactCountryFlag
-                                        countryCode={i18n.language === 'en' ? 'GB' : 'FI'}
-                                        svg
-                                        style={{ width: '1.5em', height: '1.5em', marginRight: '0.5em' }}
-                                    />
-                                </button>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </header >
-            <main>{children}</main>
-        </>
-    );
-};
-
-export default Layout;
+  return (
+    <>
+      <a className="skip-link" href="#main">
+        {t.skipLink}
+      </a>
+      <header className="site-header">
+        <div className="container header-inner">
+          <a className="brand" href={home}>
+            <Heart className="brand-heart" width={16} height={16} />
+            {site.name}
+          </a>
+          <nav className="site-nav" aria-label={t.nav.mainLabel}>
+            <ul>
+              <li>
+                <a href={anchor('work')}>{t.nav.work}</a>
+              </li>
+              <li>
+                <a href={projectsPath} aria-current={route.page === 'projects' ? 'page' : undefined}>
+                  {t.nav.projects}
+                </a>
+              </li>
+              <li>
+                <a href={anchor('experience')}>{t.nav.experience}</a>
+              </li>
+              <li>
+                <a href={anchor('skills')}>{t.nav.skills}</a>
+              </li>
+              <li>
+                <a href={anchor('contact')}>{t.nav.contact}</a>
+              </li>
+            </ul>
+          </nav>
+          <div className="header-actions">
+            <a className="lang-switch" href={pathFor(altRoute)} hrefLang={alt} lang={alt}>
+              <span className="visually-hidden">{t.langSwitch.other}</span>
+              <span aria-hidden="true">{t.langSwitch.otherShort}</span>
+            </a>
+            <button
+              type="button"
+              className="icon-btn theme-toggle"
+              data-theme-toggle=""
+              data-label-dark={t.theme.toDark}
+              data-label-light={t.theme.toLight}
+              aria-label={t.theme.toDark}
+            >
+              <Moon className="icon-moon" />
+              <Sun className="icon-sun" />
+            </button>
+            <a className="btn btn--primary btn--small header-cv" href={site.cv} download={site.cvFileName}>
+              <Download width={18} height={18} />
+              {t.cv}
+            </a>
+          </div>
+        </div>
+      </header>
+      <main id="main" tabIndex={-1}>
+        {children}
+      </main>
+      <footer className="site-footer">
+        <div className="container footer-inner">
+          <p>
+            © {new Date().getFullYear()} {site.name} · {t.footer.built} ·{' '}
+            <a href={site.repo} target="_blank" rel="noopener noreferrer">
+              {t.footer.source}
+            </a>
+          </p>
+          <ul className="footer-links">
+            <li>
+              <a href={`mailto:${site.email}`} aria-label={`${t.contact.emailLabel}: ${site.email}`}>
+                <Mail />
+              </a>
+            </li>
+            <li>
+              <a href={site.linkedin} target="_blank" rel="noopener noreferrer" aria-label={t.contact.linkedin}>
+                <LinkedIn />
+              </a>
+            </li>
+            <li>
+              <a href={site.github} target="_blank" rel="noopener noreferrer" aria-label={t.contact.github}>
+                <GitHub />
+              </a>
+            </li>
+          </ul>
+        </div>
+      </footer>
+    </>
+  );
+}
