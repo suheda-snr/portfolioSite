@@ -1,0 +1,97 @@
+/* Soft Teal design tokens.
+   Light theme on :root; dark theme follows the OS unless the visitor picks one
+   (data-theme on <html>, set by the toggle and remembered in localStorage). */
+:root {
+  /* Color */
+  --bg: #f3f8f6;
+  --surface: #ffffff;
+  --tint: #e8f2ee;
+  --ink: #1e3330;
+  --muted: #4b605b;
+  --line: #d3e9e1;
+  --teal: #1f5f56;
+  --on-teal: #ffffff;
+  --rose: #a84646;
+  --rose-soft: #f7dfdb;
+  --on-rose-soft: #7a2e2e;
+  --mint: #d3e9e1;
+  --on-mint: #1f5f56;
+  --heart: #d5706e;
+  --blob: #d3e9e1;
+  --shadow: 0 1px 2px rgb(30 51 48 / 6%), 0 8px 24px -12px rgb(30 51 48 / 18%);
+  --focus: #1f5f56;
+
+  /* Type */
+  --font-display: 'Bricolage Grotesque Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Nunito Sans Variable', 'Segoe UI', system-ui, sans-serif;
+  --step--1: 0.875rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.25rem;
+  --step-2: clamp(1.35rem, 1.2rem + 0.6vw, 1.6rem);
+  --step-3: clamp(1.7rem, 1.4rem + 1.3vw, 2.3rem);
+  --step-4: clamp(2.5rem, 1.9rem + 3vw, 4rem);
+
+  /* Space (4px based) */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4.5rem;
+  --sp-9: 6rem;
+
+  /* Shape */
+  --r-sm: 10px;
+  --r-md: 18px;
+  --r-lg: 28px;
+  --r-pill: 999px;
+
+  --container: 1120px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #0f1e1c;
+    --surface: #162a27;
+    --tint: #13241f;
+    --ink: #e4efeb;
+    --muted: #a7bcb6;
+    --line: #26433d;
+    --teal: #7cc4b4;
+    --on-teal: #0d2421;
+    --rose: #f0a9a6;
+    --rose-soft: #3a2729;
+    --on-rose-soft: #f8d3d1;
+    --mint: #20403a;
+    --on-mint: #a6ddd0;
+    --heart: #f0a9a6;
+    --blob: #1d3a35;
+    --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 10px 28px -14px rgb(0 0 0 / 60%);
+    --focus: #7cc4b4;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #0f1e1c;
+  --surface: #162a27;
+  --tint: #13241f;
+  --ink: #e4efeb;
+  --muted: #a7bcb6;
+  --line: #26433d;
+  --teal: #7cc4b4;
+  --on-teal: #0d2421;
+  --rose: #f0a9a6;
+  --rose-soft: #3a2729;
+  --on-rose-soft: #f8d3d1;
+  --mint: #20403a;
+  --on-mint: #a6ddd0;
+  --heart: #f0a9a6;
+  --blob: #1d3a35;
+  --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 10px 28px -14px rgb(0 0 0 / 60%);
+  --focus: #7cc4b4;
+  color-scheme: dark;
+}
