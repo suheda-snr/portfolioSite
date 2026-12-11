@@ -492,8 +492,9 @@ main:focus {
 }
 
 /* ---------- Scroll reveal ----------
-   Pure CSS, progressive: content is always visible. Where scroll-driven
-   animations are supported, items fade up as they enter the viewport. */
+   Pure CSS, progressive: content is always visible and fully opaque (no fade,
+   so text contrast is never reduced). Where scroll-driven animations are
+   supported, items slide up a little as they enter the viewport. */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
     .reveal {
@@ -506,11 +507,9 @@ main:focus {
 
 @keyframes reveal {
   from {
-    opacity: 0;
-    transform: translateY(24px);
+    transform: translateY(28px) scale(0.985);
   }
   to {
-    opacity: 1;
     transform: none;
   }
 }
