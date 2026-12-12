@@ -299,16 +299,18 @@ export const fiProjects: Record<string, ProjectText> = {
     result: 'Arvosana 5/5.',
   },
   'twilio-motivation': {
-    tagline: 'Tekstiviestiautomaatio',
-    context: 'Oma projekti',
-    summary: 'Node.js-työkalu, joka lähettää päivittäin motivoivan tekstiviestin Twilio API:n kautta.',
-    problem: 'Lähettää joka päivä eri motivoiva viesti ilman käsityötä.',
+    tagline: 'Päivittäinen tekstiviestiautomaatio',
+    context: 'Oma projekti · 2025',
+    summary:
+      'Pieni TypeScript-botti, joka lähettää minulle joka aamu kello 7 motivoivan tekstiviestin, täysin automaattisesti GitHub Actionsin avulla.',
+    problem:
+      'Halusin pienen piristyksen jokaisen päivän alkuun ja samalla käytännön tavan harjoitella automaatiota ja ulkoisten rajapintojen käyttöä.',
     built: [
-      'Ajastettu tekstiviestien lähetys node-cronilla',
-      'Satunnaistetut päivän lainaukset ja muokattava vastaanottajalista',
-      'Twilio API:n nopeusrajoitusten käsittely',
+      'Hakee satunnaisen lainauksen ZenQuotes-rajapinnasta, ja jos rajapinta ei vastaa, käyttää varaviestiä',
+      'Lisää lainaukseen lyhyen, satunnaisesti valitun kannustuksen',
+      'Lähettää viestin tekstiviestinä Twilio-rajapinnan kautta',
+      'Toimii automaattisesti joka aamu ajastetulla GitHub Actions -työnkululla, ja tunnukset on tallennettu salaisuuksina',
     ],
-    // CHECK(Suheda): confirm you built it alone.
     role: ['Oma projekti, jonka suunnittelin ja toteutin itse'],
   },
   portfolio: {

@@ -293,16 +293,18 @@ export const enProjects: Record<string, ProjectText> = {
     result: 'Grade 5/5.',
   },
   'twilio-motivation': {
-    tagline: 'SMS automation',
-    context: 'Personal project',
-    summary: 'A Node.js tool that sends a daily motivational text message through the Twilio API.',
-    problem: 'Send a different motivational message every day without doing it by hand.',
+    tagline: 'Daily SMS automation',
+    context: 'Personal project · 2025',
+    summary:
+      'A small TypeScript bot that sends me a motivational text message every morning at 7, fully automated with GitHub Actions.',
+    problem:
+      'I wanted a small boost of positivity at the start of each day, and a hands-on way to practise automation and working with third-party APIs.',
     built: [
-      'Scheduled SMS delivery with node-cron',
-      'Randomized daily quotes and a configurable recipient list',
-      'Handling of Twilio API rate limits',
+      'Fetches a random quote from the ZenQuotes API, with a fallback message if the API is unavailable',
+      'Adds a short, randomly chosen encouragement to the quote',
+      'Sends the message as an SMS through the Twilio API',
+      'Runs automatically every morning with a scheduled GitHub Actions workflow, with credentials stored as secrets',
     ],
-    // CHECK(Suheda): confirm you built it alone.
     role: ['Solo project: I designed and built it myself'],
   },
   portfolio: {
