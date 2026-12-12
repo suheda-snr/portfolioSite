@@ -17,24 +17,27 @@ function syncThemeButtons(): void {
 }
 
 // ---------- Small-screen menu ----------
-const header = document.querySelector<HTMLElement>('.site-header');
-const menuButton = document.querySelector<HTMLButtonElement>('[data-menu-toggle]');
+// Looked up on use, not at load, so this also works when the page is rendered later (dev).
+const getHeader = () => document.querySelector<HTMLElement>('.site-header');
+const getMenuButton = () => document.querySelector<HTMLButtonElement>('[data-menu-toggle]');
 const desktopQuery = window.matchMedia('(min-width: 900px)');
 
 function setMenu(open: boolean): void {
+  const header = getHeader();
+  const menuButton = getMenuButton();
   if (!header || !menuButton) return;
   header.classList.toggle('is-open', open);
   menuButton.setAttribute('aria-expanded', String(open));
 }
 
 function menuOpen(): boolean {
-  return menuButton?.getAttribute('aria-expanded') === 'true';
+  return getMenuButton()?.getAttribute('aria-expanded') === 'true';
 }
 
 function onKeydown(event: KeyboardEvent): void {
   if (event.key === 'Escape' && menuOpen()) {
     setMenu(false);
-    menuButton?.focus();
+    getMenuButton()?.focus();
   }
 }
 
