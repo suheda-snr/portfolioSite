@@ -16,9 +16,9 @@ copy-email button), and the site works with JavaScript turned off.
 | `/projects/` | `/fi/projects/` | All projects |
 | `/projects/<id>/` | `/fi/projects/<id>/` | One page per project |
 
-Projects, in site order: Argus, HELIOS (both featured on the home page), X-it,
-NordFlix, Duunitori Job Scraper, Tastopia, Daily Motivation SMS, and this portfolio.
-That makes 20 pages plus `404.html` and `sitemap.xml`.
+Projects, in site order: Argus, HELIOS (both featured on the home page),
+Privacy Inspector, X-it, NordFlix, Duunitori Job Scraper, Tastopia, Daily Motivation
+SMS, and this portfolio. That makes 22 pages plus `404.html` and `sitemap.xml`.
 
 ## Commands
 
@@ -83,6 +83,8 @@ scripts/
 ```
 
 - Fonts (Bricolage Grotesque, Nunito Sans) are self-hosted through `@fontsource`.
+- On screens narrower than 900px the nav collapses into a menu button
+  (`enhance.ts`). Without JavaScript the nav stays visible as a scrollable row.
 - Dark mode follows the system setting; the header toggle overrides it and is
   remembered in the browser.
 - Animations are turned off for visitors who prefer reduced motion.
