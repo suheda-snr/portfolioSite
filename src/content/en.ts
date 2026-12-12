@@ -10,7 +10,7 @@ export const en: Strings = {
       'Projects by Suheda Sener, from a bachelor’s thesis and a hackathon final to web, mobile, backend and automation projects.',
     notFoundTitle: 'Page not found · Suheda Sener',
   },
-  nav: { work: 'Work', experience: 'Experience', skills: 'Skills', contact: 'Contact', projects: 'Projects', mainLabel: 'Main' },
+  nav: { work: 'Work', experience: 'Experience', skills: 'Skills', contact: 'Contact', projects: 'Projects', mainLabel: 'Main', menu: 'Menu' },
   skipLink: 'Skip to content',
   theme: { toDark: 'Switch to dark theme', toLight: 'Switch to light theme' },
   langSwitch: { label: 'Language', other: 'Suomeksi', otherShort: 'FI' },

@@ -13,7 +13,7 @@ export const fi: Strings = {
       'Suheda Senerin projekteja: opinnäytetyö, hackathonin finaali sekä verkko-, mobiili-, backend- ja automaatioprojekteja.',
     notFoundTitle: 'Sivua ei löytynyt · Suheda Sener',
   },
-  nav: { work: 'Työt', experience: 'Kokemus', skills: 'Osaaminen', contact: 'Yhteystiedot', projects: 'Projektit', mainLabel: 'Päävalikko' },
+  nav: { work: 'Työt', experience: 'Kokemus', skills: 'Osaaminen', contact: 'Yhteystiedot', projects: 'Projektit', mainLabel: 'Päävalikko', menu: 'Valikko' },
   skipLink: 'Siirry sisältöön',
   theme: { toDark: 'Vaihda tummaan teemaan', toLight: 'Vaihda vaaleaan teemaan' },
   langSwitch: { label: 'Kieli', other: 'In English', otherShort: 'EN' },

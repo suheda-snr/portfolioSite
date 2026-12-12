@@ -11,6 +11,8 @@
     <link rel="apple-touch-icon" href="/logo192.png" />
     <link rel="manifest" href="/manifest.json" />
     <script>
+      // Lets CSS know the menu button will work (without JS the nav stays visible).
+      document.documentElement.classList.add('js');
       // Apply a saved theme before first paint so there is no flash.
       try {
         var t = localStorage.getItem('theme');

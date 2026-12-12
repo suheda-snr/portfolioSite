@@ -55,7 +55,7 @@ export interface Strings {
     projectsDescription: string;
     notFoundTitle: string;
   };
-  nav: { work: string; experience: string; skills: string; contact: string; projects: string; mainLabel: string };
+  nav: { work: string; experience: string; skills: string; contact: string; projects: string; mainLabel: string; menu: string };
   skipLink: string;
   theme: { toDark: string; toLight: string };
   langSwitch: { label: string; other: string; otherShort: string };

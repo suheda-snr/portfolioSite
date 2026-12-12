@@ -85,3 +85,15 @@ export const Moon = (p: P) => (
     <path fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" />
   </svg>
 );
+
+export const Menu = (p: P) => (
+  <svg {...base} {...p}>
+    <path fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" d="M4 7h16M4 12h16M4 17h16" />
+  </svg>
+);
+
+export const Close = (p: P) => (
+  <svg {...base} {...p}>
+    <path fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" d="M6 6l12 12M18 6 6 18" />
+  </svg>
+);
