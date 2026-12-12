@@ -39,6 +39,44 @@ export function Chips({ items, label }: { items: string[]; label?: string }) {
  * A project screenshot, or a soft illustrated placeholder when there is none yet.
  * `priority` loads it eagerly (use for the first image on a page).
  */
+/** Placeholder art: a sensor in a landscape (default). */
+function SensorArt() {
+  return (
+    <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+      <path className="ph-hill2" d="M0 132c40-18 80-24 120-14s80 8 120-8 60-14 80-8v78H0z" />
+      <path className="ph-hill" d="M0 150c50-12 90-10 140 0s100 8 180-12v42H0z" />
+      <g className="ph-tree">
+        <path d="M70 140l14-34 14 34z" />
+        <path d="M92 142l11-27 11 27z" />
+        <path d="M226 136l13-30 13 30z" />
+      </g>
+      <circle className="ph-node" cx="168" cy="92" r="6" />
+      <path className="ph-wave" d="M154 78a20 20 0 0 1 28 0M147 70a30 30 0 0 1 42 0M140 62a40 40 0 0 1 56 0" />
+    </svg>
+  );
+}
+
+/** Placeholder art: a web page under a magnifying glass. */
+function ScanArt() {
+  return (
+    <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
+      <rect className="ph-hill2" x="88" y="56" width="150" height="104" rx="10" />
+      <path className="ph-hill" d="M98 56h130a10 10 0 0 1 10 10v8H88v-8a10 10 0 0 1 10-10z" />
+      <g className="ph-tree">
+        <circle cx="100" cy="65" r="3" />
+        <circle cx="110" cy="65" r="3" />
+        <rect x="102" y="88" width="64" height="7" rx="3.5" />
+        <rect x="102" y="104" width="96" height="7" rx="3.5" />
+        <rect x="102" y="120" width="80" height="7" rx="3.5" />
+        <rect x="102" y="136" width="52" height="7" rx="3.5" />
+      </g>
+      <circle className="ph-wave" cx="206" cy="112" r="22" />
+      <path className="ph-wave" d="M222 128l18 18" strokeWidth="6" />
+      <circle className="ph-node" cx="206" cy="112" r="5" />
+    </svg>
+  );
+}
+
 export function ProjectVisual({
   project,
   index = 0,
@@ -57,17 +95,7 @@ export function ProjectVisual({
   if (!img) {
     return (
       <div className="visual visual--placeholder" aria-hidden="true">
-        <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
-          <path className="ph-hill2" d="M0 132c40-18 80-24 120-14s80 8 120-8 60-14 80-8v78H0z" />
-          <path className="ph-hill" d="M0 150c50-12 90-10 140 0s100 8 180-12v42H0z" />
-          <g className="ph-tree">
-            <path d="M70 140l14-34 14 34z" />
-            <path d="M92 142l11-27 11 27z" />
-            <path d="M226 136l13-30 13 30z" />
-          </g>
-          <circle className="ph-node" cx="168" cy="92" r="6" />
-          <path className="ph-wave" d="M154 78a20 20 0 0 1 28 0M147 70a30 30 0 0 1 42 0M140 62a40 40 0 0 1 56 0" />
-        </svg>
+        {project.id === 'privacy-inspector' ? <ScanArt /> : <SensorArt />}
         <span className="ph-title">{project.title}</span>
       </div>
     );

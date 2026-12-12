@@ -27,9 +27,8 @@ export const en: Strings = {
     eyebrow: 'About',
     title: 'A bit about me',
     paragraphs: [
-      'I like working on the parts of a system that have to work together: hardware and sensors, the data they produce, the services that process it, and the screens people actually use. Most of my projects have touched several of these at once.',
-      'I started out studying metallurgical engineering. I switched to IT when I noticed I could spend hours solving problems and building small tools without noticing the time pass. During my studies I also took part in a cross-university Erasmus+ project in the Netherlands.',
-      'Right now I’m looking for a junior role or traineeship in Finland. I’m interested in software development, IT systems, testing and QA, integrations and technical support, and I’m happy to learn whatever the job needs.',
+      'I enjoy figuring out how things work, exploring new ideas and turning what I learn into something practical. I’m interested in seeing the bigger picture and understanding how different pieces fit together.',
+      'I learn best by experimenting, trying things myself and working through challenges. I value curiosity, continuous learning and good collaboration.',
     ],
     educationLabel: 'Education',
     degree: 'Bachelor of Engineering in Information Technologies',
@@ -51,6 +50,7 @@ export const en: Strings = {
     intro: 'Both combine hardware, data and software, so they show how I approach a problem from start to finish.',
     problem: 'Problem',
     built: 'What I built',
+    builtTeam: 'What the team built',
     stack: 'Stack',
     result: 'Result',
     role: 'My role',
@@ -196,6 +196,25 @@ export const enProjects: Record<string, ProjectText> = {
       'I designed the Qt/QML interface components and visualizations',
     ],
     result: 'Finalist at Qtathon 2025: top 10 of about 200 teams.',
+  },
+  'privacy-inspector': {
+    tagline: 'AI-assisted privacy scanning tool',
+    context: 'Team project (4 students) · January–February 2026',
+    summary:
+      'A tool that scans a computer’s app data and websites for personal and tracking data. It then uses AI to rate the privacy risks and suggest what to do about them.',
+    teamBuilt: true,
+    built: [
+      'A scanner for Windows app data folders (JSON, text and SQLite files) that detects personal data such as email addresses and phone numbers',
+      'A website scanner that finds tracking scripts, cookies and data collection',
+      'AI analysis with Google Gemini that classifies the findings, rates their risk and suggests fixes',
+      'A FastAPI backend and a React/TypeScript web interface for the results',
+    ],
+    role: [
+      'Set up the FastAPI backend and its API documentation (Swagger)',
+      'Built the AI analysis service with Gemini, including the prompts and the risk recommendations',
+      'Connected the desktop and website scanners to the AI analysis, and helped build the website scanner',
+      'Connected the React frontend to the scanning APIs',
+    ],
   },
   'x-it': {
     tagline: 'Escape room platform',

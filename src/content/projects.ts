@@ -36,6 +36,25 @@ export const projectBases: ProjectBase[] = [
     images: ['helios', 'helios2'],
   },
   {
+    id: 'privacy-inspector',
+    title: 'Privacy Inspector',
+    stack: [
+      'Python',
+      'FastAPI',
+      'Google Gemini API',
+      'Selenium',
+      'BeautifulSoup',
+      'SQLite',
+      'React',
+      'TypeScript',
+      'Vite',
+      'Tailwind CSS',
+    ],
+    links: [{ type: 'github', url: 'https://github.com/AI-Enhanced-Privacy-Inspection-Tool/privacy-inspector' }],
+    // TODO(Suheda): add a Privacy Inspector screenshot (results view) and list its key here.
+    images: [],
+  },
+  {
     id: 'x-it',
     title: 'X-it',
     stack: ['React Native', 'TypeScript', 'NestJS', 'PostgreSQL', 'Prisma', 'Docker', 'Zustand', 'Swagger', 'Firebase'],

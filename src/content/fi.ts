@@ -30,9 +30,8 @@ export const fi: Strings = {
     eyebrow: 'Minusta',
     title: 'Vähän minusta',
     paragraphs: [
-      'Pidän työstä, jossa järjestelmän eri osien täytyy toimia yhdessä: laitteet ja anturit, niiden tuottama data, sitä käsittelevät palvelut ja käyttöliittymät, joita ihmiset oikeasti käyttävät. Useimmissa projekteissani olen tehnyt montaa näistä samaan aikaan.',
-      'Opiskelin alun perin metallurgiaa. Vaihdoin IT-alalle, kun huomasin, että pystyin ratkomaan ongelmia ja rakentamaan pieniä työkaluja tuntikausia huomaamatta ajan kulumista. Opintojeni aikana osallistuin myös korkeakoulujen yhteiseen Erasmus+ -projektiin Alankomaissa.',
-      'Etsin nyt junioritehtävää tai harjoittelupaikkaa Suomesta. Minua kiinnostavat ohjelmistokehitys, IT-järjestelmät, testaus ja laadunvarmistus, integraatiot sekä tekninen tuki, ja opettelen mielelläni sen, mitä työ vaatii.',
+      'Minusta on kiinnostavaa selvittää, miten asiat toimivat, tutkia uusia ideoita ja muuttaa oppimani joksikin käytännölliseksi. Haluan nähdä kokonaiskuvan ja ymmärtää, miten eri osat sopivat yhteen.',
+      'Opin parhaiten kokeilemalla, tekemällä itse ja ratkomalla haasteita. Arvostan uteliaisuutta, jatkuvaa oppimista ja hyvää yhteistyötä.',
     ],
     educationLabel: 'Koulutus',
     // CHECK(Suheda): use the exact degree name from your study records
@@ -56,6 +55,7 @@ export const fi: Strings = {
     intro: 'Molemmissa yhdistyvät laitteisto, data ja ohjelmisto, joten niistä näkee, miten lähden ratkaisemaan ongelmaa alusta loppuun.',
     problem: 'Ongelma',
     built: 'Mitä rakensin',
+    builtTeam: 'Mitä tiimi rakensi',
     stack: 'Teknologiat',
     result: 'Tulos',
     role: 'Roolini',
@@ -202,6 +202,25 @@ export const fiProjects: Record<string, ProjectText> = {
       'Suunnittelin QML/Qt-käyttöliittymäkomponentit ja visualisoinnit',
     ],
     result: 'Qtathon 2025 -finalisti: top 10 noin 200 tiimistä.',
+  },
+  'privacy-inspector': {
+    tagline: 'Tekoälyavusteinen tietosuojaskanneri',
+    context: 'Tiimiprojekti (4 opiskelijaa) · tammi–helmikuu 2026',
+    summary:
+      'Työkalu, joka etsii tietokoneen sovellusdatasta ja verkkosivuilta henkilö- ja seurantatietoja. Sen jälkeen tekoäly arvioi tietosuojariskit ja ehdottaa, mitä niille kannattaa tehdä.',
+    teamBuilt: true,
+    built: [
+      'Skanneri Windows-sovellusten datakansioille (JSON-, teksti- ja SQLite-tiedostot), joka tunnistaa henkilötietoja, kuten sähköpostiosoitteita ja puhelinnumeroita',
+      'Verkkosivuskanneri, joka löytää seurantaskriptit, evästeet ja tiedonkeruun',
+      'Tekoälyanalyysi Google Geminillä: löydösten luokittelu, riskiarvio ja korjausehdotukset',
+      'FastAPI-taustajärjestelmä ja React/TypeScript-verkkokäyttöliittymä tuloksille',
+    ],
+    role: [
+      'Pystytin FastAPI-taustajärjestelmän ja sen API-dokumentaation (Swagger)',
+      'Rakensin Gemini-pohjaisen tekoälyanalyysipalvelun, mukaan lukien kehotteet ja riskisuositukset',
+      'Yhdistin työpöytä- ja verkkosivuskannerit tekoälyanalyysiin ja osallistuin verkkosivuskannerin rakentamiseen',
+      'Yhdistin React-käyttöliittymän skannausrajapintoihin',
+    ],
   },
   'x-it': {
     tagline: 'Pakohuonealusta',
