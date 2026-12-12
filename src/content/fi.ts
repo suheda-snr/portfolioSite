@@ -21,7 +21,7 @@ export const fi: Strings = {
   hero: {
     hello: 'Hei, olen',
     role: 'Ohjelmisto- ja järjestelmäinsinööri',
-    lead: 'Opiskelen tietotekniikkaa Oulussa ja valmistun toukokuussa 2027. Olen tehnyt verkko- ja mobiilisovelluksia, taustajärjestelmiä ja IoT-projekteja, ja selvittänyt vikoja myös tuotannossa olevasta järjestelmästä. Haluan ymmärtää, miten koko järjestelmä toimii, en vain omaa osaani siitä.',
+    lead: 'Minusta on kiinnostavaa selvittää, miten asiat toimivat, tutkia uusia ideoita ja muuttaa oppimani joksikin käytännölliseksi. Haluan nähdä kokonaiskuvan ja ymmärtää, miten eri osat sopivat yhteen. Opin parhaiten kokeilemalla, tekemällä itse ja ratkomalla haasteita. Arvostan uteliaisuutta, jatkuvaa oppimista ja hyvää yhteistyötä.',
     status: 'Etsin junioritehtäviä ja harjoittelupaikkoja · Oulu',
     sayHello: 'Ota yhteyttä',
     avatarAlt: 'Piirroskuva Suhedasta vilkuttamassa',
@@ -30,8 +30,9 @@ export const fi: Strings = {
     eyebrow: 'Minusta',
     title: 'Vähän minusta',
     paragraphs: [
-      'Minusta on kiinnostavaa selvittää, miten asiat toimivat, tutkia uusia ideoita ja muuttaa oppimani joksikin käytännölliseksi. Haluan nähdä kokonaiskuvan ja ymmärtää, miten eri osat sopivat yhteen.',
-      'Opin parhaiten kokeilemalla, tekemällä itse ja ratkomalla haasteita. Arvostan uteliaisuutta, jatkuvaa oppimista ja hyvää yhteistyötä.',
+      'Pidän työstä, jossa järjestelmän eri osien täytyy toimia yhdessä: laitteet ja anturit, niiden tuottama data, sitä käsittelevät palvelut ja käyttöliittymät, joita ihmiset oikeasti käyttävät. Useimmissa projekteissani olen tehnyt montaa näistä samaan aikaan.',
+      'Opiskelin alun perin metallurgiaa. Vaihdoin IT-alalle, kun huomasin, että pystyin ratkomaan ongelmia ja rakentamaan pieniä työkaluja tuntikausia huomaamatta ajan kulumista. Opintojeni aikana osallistuin myös korkeakoulujen yhteiseen Erasmus+ -projektiin Alankomaissa.',
+      'Etsin nyt junioritehtävää tai harjoittelupaikkaa Suomesta. Minua kiinnostavat ohjelmistokehitys, IT-järjestelmät, testaus ja laadunvarmistus, integraatiot sekä tekninen tuki, ja opettelen mielelläni sen, mitä työ vaatii.',
     ],
     educationLabel: 'Koulutus',
     // CHECK(Suheda): use the exact degree name from your study records

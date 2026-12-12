@@ -18,7 +18,7 @@ export const en: Strings = {
   hero: {
     hello: 'Hei, I’m',
     role: 'Software & Systems Engineer',
-    lead: 'I study IT engineering in Oulu and graduate in May 2027. I’ve worked on web and mobile apps, backend services and IoT projects, and I’ve tracked down problems in a live production system. I like understanding how a whole system fits together, not just my own part of it.',
+    lead: 'I enjoy figuring out how things work, exploring new ideas and turning what I learn into something practical. I’m interested in seeing the bigger picture and understanding how different pieces fit together. I learn best by experimenting, trying things myself and working through challenges. I value curiosity, continuous learning and good collaboration.',
     status: 'Looking for junior roles and traineeships · Oulu, Finland',
     sayHello: 'Get in touch',
     avatarAlt: 'Illustration of Suheda waving',
@@ -27,8 +27,9 @@ export const en: Strings = {
     eyebrow: 'About',
     title: 'A bit about me',
     paragraphs: [
-      'I enjoy figuring out how things work, exploring new ideas and turning what I learn into something practical. I’m interested in seeing the bigger picture and understanding how different pieces fit together.',
-      'I learn best by experimenting, trying things myself and working through challenges. I value curiosity, continuous learning and good collaboration.',
+      'I like working on the parts of a system that have to work together: hardware and sensors, the data they produce, the services that process it, and the screens people actually use. Most of my projects have touched several of these at once.',
+      'I started out studying metallurgical engineering. I switched to IT when I noticed I could spend hours solving problems and building small tools without noticing the time pass. During my studies I also took part in a cross-university Erasmus+ project in the Netherlands.',
+      'Right now I’m looking for a junior role or traineeship in Finland. I’m interested in software development, IT systems, testing and QA, integrations and technical support, and I’m happy to learn whatever the job needs.',
     ],
     educationLabel: 'Education',
     degree: 'Bachelor of Engineering in Information Technologies',
