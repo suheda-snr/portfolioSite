@@ -64,12 +64,14 @@ export function ProjectPage({ lang, id }: { lang: Lang; id: string }) {
 
       <div className="project-layout">
         <div className="project-main">
-          <section aria-labelledby="h-problem">
-            <h2 id="h-problem">{t.work.problem}</h2>
-            <p>{p.problem}</p>
-          </section>
+          {p.problem && (
+            <section aria-labelledby="h-problem">
+              <h2 id="h-problem">{t.work.problem}</h2>
+              <p>{p.problem}</p>
+            </section>
+          )}
           <section aria-labelledby="h-built">
-            <h2 id="h-built">{t.work.built}</h2>
+            <h2 id="h-built">{p.teamBuilt ? t.work.builtTeam : t.work.built}</h2>
             <ul className="built-list">
               {p.built.map((b) => (
                 <li key={b}>{b}</li>

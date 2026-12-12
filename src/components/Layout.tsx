@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { getStrings, pathFor, site, type Lang, type Route } from '../content';
-import { Download, GitHub, Heart, LinkedIn, Mail, Moon, Sun } from './Icons';
+import { Close, GitHub, Heart, LinkedIn, Mail, Menu, Moon, Sun } from './Icons';
 
 function otherLang(lang: Lang): Lang {
   return lang === 'en' ? 'fi' : 'en';
@@ -26,7 +26,19 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
             <Heart className="brand-heart" width={16} height={16} />
             {site.name}
           </a>
-          <nav className="site-nav" aria-label={t.nav.mainLabel}>
+          {/* Shown on small screens only when JavaScript runs; without JS the nav stays visible. */}
+          <button
+            type="button"
+            className="icon-btn menu-toggle"
+            data-menu-toggle=""
+            aria-controls="site-nav"
+            aria-expanded="false"
+            aria-label={t.nav.menu}
+          >
+            <Menu className="icon-menu" />
+            <Close className="icon-close" />
+          </button>
+          <nav className="site-nav" id="site-nav" aria-label={t.nav.mainLabel}>
             <ul>
               <li>
                 <a href={anchor('work')}>{t.nav.work}</a>
@@ -63,10 +75,6 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
               <Moon className="icon-moon" />
               <Sun className="icon-sun" />
             </button>
-            <a className="btn btn--primary btn--small header-cv" href={site.cv} download={site.cvFileName}>
-              <Download width={18} height={18} />
-              {t.cv}
-            </a>
           </div>
         </div>
       </header>

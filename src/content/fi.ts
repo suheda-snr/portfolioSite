@@ -13,7 +13,7 @@ export const fi: Strings = {
       'Suheda Senerin projekteja: opinnäytetyö, hackathonin finaali sekä verkko-, mobiili-, backend- ja automaatioprojekteja.',
     notFoundTitle: 'Sivua ei löytynyt · Suheda Sener',
   },
-  nav: { work: 'Työt', experience: 'Kokemus', skills: 'Osaaminen', contact: 'Yhteystiedot', projects: 'Projektit', mainLabel: 'Päävalikko' },
+  nav: { work: 'Työt', experience: 'Kokemus', skills: 'Osaaminen', contact: 'Yhteystiedot', projects: 'Projektit', mainLabel: 'Päävalikko', menu: 'Valikko' },
   skipLink: 'Siirry sisältöön',
   theme: { toDark: 'Vaihda tummaan teemaan', toLight: 'Vaihda vaaleaan teemaan' },
   langSwitch: { label: 'Kieli', other: 'In English', otherShort: 'EN' },
@@ -21,7 +21,7 @@ export const fi: Strings = {
   hero: {
     hello: 'Hei, olen',
     role: 'Ohjelmisto- ja järjestelmäinsinööri',
-    lead: 'Opiskelen tietotekniikkaa Oulussa ja valmistun toukokuussa 2027. Olen tehnyt verkko- ja mobiilisovelluksia, taustajärjestelmiä ja IoT-projekteja, ja selvittänyt vikoja myös tuotannossa olevasta järjestelmästä. Haluan ymmärtää, miten koko järjestelmä toimii, en vain omaa osaani siitä.',
+    lead: 'Opiskelen tietotekniikkaa Oulussa ja valmistun toukokuussa 2027. Olen tehnyt verkko- ja mobiilisovelluksia, taustajärjestelmiä ja IoT-projekteja. Minusta on kiinnostavaa selvittää, miten asiat toimivat, nähdä kokonaiskuva ja muuttaa oppimani joksikin käytännölliseksi.',
     status: 'Etsin junioritehtäviä ja harjoittelupaikkoja · Oulu',
     sayHello: 'Ota yhteyttä',
     avatarAlt: 'Piirroskuva Suhedasta vilkuttamassa',
@@ -56,6 +56,7 @@ export const fi: Strings = {
     intro: 'Molemmissa yhdistyvät laitteisto, data ja ohjelmisto, joten niistä näkee, miten lähden ratkaisemaan ongelmaa alusta loppuun.',
     problem: 'Ongelma',
     built: 'Mitä rakensin',
+    builtTeam: 'Mitä tiimi rakensi',
     stack: 'Teknologiat',
     result: 'Tulos',
     role: 'Roolini',
@@ -202,6 +203,25 @@ export const fiProjects: Record<string, ProjectText> = {
       'Suunnittelin QML/Qt-käyttöliittymäkomponentit ja visualisoinnit',
     ],
     result: 'Qtathon 2025 -finalisti: top 10 noin 200 tiimistä.',
+  },
+  'privacy-inspector': {
+    tagline: 'Tekoälyavusteinen tietosuojaskanneri',
+    context: 'Tiimiprojekti (4 opiskelijaa) · tammi–helmikuu 2026',
+    summary:
+      'Työkalu, joka etsii tietokoneen sovellusdatasta ja verkkosivuilta henkilö- ja seurantatietoja. Sen jälkeen tekoäly arvioi tietosuojariskit ja ehdottaa, mitä niille kannattaa tehdä.',
+    teamBuilt: true,
+    built: [
+      'Skanneri Windows-sovellusten datakansioille (JSON-, teksti- ja SQLite-tiedostot), joka tunnistaa henkilötietoja, kuten sähköpostiosoitteita ja puhelinnumeroita',
+      'Verkkosivuskanneri, joka löytää seurantaskriptit, evästeet ja tiedonkeruun',
+      'Tekoälyanalyysi Google Geminillä: löydösten luokittelu, riskiarvio ja korjausehdotukset',
+      'FastAPI-taustajärjestelmä ja React/TypeScript-verkkokäyttöliittymä tuloksille',
+    ],
+    role: [
+      'Pystytin FastAPI-taustajärjestelmän ja sen API-dokumentaation (Swagger)',
+      'Rakensin Gemini-pohjaisen tekoälyanalyysipalvelun, mukaan lukien kehotteet ja riskisuositukset',
+      'Yhdistin työpöytä- ja verkkosivuskannerit tekoälyanalyysiin ja osallistuin verkkosivuskannerin rakentamiseen',
+      'Yhdistin React-käyttöliittymän skannausrajapintoihin',
+    ],
   },
   'x-it': {
     tagline: 'Pakohuonealusta',

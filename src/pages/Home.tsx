@@ -191,12 +191,14 @@ function CaseStudy({ project: p, lang, t, flip }: { project: Project; lang: Lang
         </h3>
         {p.context && <p className="case-context">{p.context}</p>}
         <dl className="case-fields">
+          {p.problem && (
+            <div>
+              <dt>{t.work.problem}</dt>
+              <dd>{p.problem}</dd>
+            </div>
+          )}
           <div>
-            <dt>{t.work.problem}</dt>
-            <dd>{p.problem}</dd>
-          </div>
-          <div>
-            <dt>{t.work.built}</dt>
+            <dt>{p.teamBuilt ? t.work.builtTeam : t.work.built}</dt>
             <dd>
               <ul className="built-list">
                 {p.built.map((b) => (
