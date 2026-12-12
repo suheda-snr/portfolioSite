@@ -18,7 +18,7 @@ export const en: Strings = {
   hero: {
     hello: 'Hei, I’m',
     role: 'Software & Systems Engineer',
-    lead: 'I study IT engineering in Oulu and graduate in May 2027. I enjoy figuring out how things work and turning what I learn into something practical. I’ve worked on web and mobile apps, backend services and IoT projects, and I’ve tracked down problems in a live production system. I like seeing the bigger picture and understanding how the pieces fit together, and I learn best by trying things myself and working through challenges.',
+    lead: 'I study IT engineering in Oulu and graduate in May 2027. I’ve worked on web and mobile apps, backend services and IoT projects. I enjoy figuring out how things work, seeing the bigger picture and turning what I learn into something practical.',
     status: 'Looking for junior roles and traineeships · Oulu, Finland',
     sayHello: 'Get in touch',
     avatarAlt: 'Illustration of Suheda waving',
