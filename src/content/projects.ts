@@ -21,8 +21,7 @@ export const projectBases: ProjectBase[] = [
       'FMI Open Data API',
     ],
     links: [{ type: 'github', url: 'https://github.com/Seraj-Shekh/Argus' }],
-    // TODO(Suheda): add an Argus screenshot (dashboard or sensor node) and list its key here.
-    images: [],
+    images: ['argus'],
   },
   {
     id: 'helios',
