@@ -92,10 +92,8 @@ export const projectBases: ProjectBase[] = [
   {
     id: 'twilio-motivation',
     title: 'Daily Motivation SMS',
-    stack: ['Node.js', 'JavaScript', 'Twilio API', 'node-cron'],
-    // TODO(Suheda): https://github.com/suheda-snr/twilio-motivation returns 404 (private or renamed?).
-    // Make the repo public or add the correct URL here.
-    links: [],
+    stack: ['Node.js', 'TypeScript', 'Twilio API', 'ZenQuotes API', 'Axios', 'GitHub Actions'],
+    links: [{ type: 'github', url: 'https://github.com/suheda-snr/dailyMotivationBot' }],
     images: ['twilio'],
   },
   {
