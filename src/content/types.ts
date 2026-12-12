@@ -23,8 +23,11 @@ export interface ProjectText {
   tagline: string;
   context?: string;
   summary: string;
-  problem: string;
+  /** Optional: leave out when there's no separate problem statement. */
+  problem?: string;
   built: string[];
+  /** True when `built` lists what the whole team built (changes the heading). */
+  teamBuilt?: boolean;
   role?: string[];
   result?: string;
 }
@@ -55,7 +58,7 @@ export interface Strings {
     projectsDescription: string;
     notFoundTitle: string;
   };
-  nav: { work: string; experience: string; skills: string; contact: string; projects: string; mainLabel: string };
+  nav: { work: string; experience: string; skills: string; contact: string; projects: string; mainLabel: string; menu: string };
   skipLink: string;
   theme: { toDark: string; toLight: string };
   langSwitch: { label: string; other: string; otherShort: string };
@@ -81,6 +84,7 @@ export interface Strings {
     intro: string;
     problem: string;
     built: string;
+    builtTeam: string;
     stack: string;
     result: string;
     role: string;

@@ -10,7 +10,7 @@ export const en: Strings = {
       'Projects by Suheda Sener, from a bachelor’s thesis and a hackathon final to web, mobile, backend and automation projects.',
     notFoundTitle: 'Page not found · Suheda Sener',
   },
-  nav: { work: 'Work', experience: 'Experience', skills: 'Skills', contact: 'Contact', projects: 'Projects', mainLabel: 'Main' },
+  nav: { work: 'Work', experience: 'Experience', skills: 'Skills', contact: 'Contact', projects: 'Projects', mainLabel: 'Main', menu: 'Menu' },
   skipLink: 'Skip to content',
   theme: { toDark: 'Switch to dark theme', toLight: 'Switch to light theme' },
   langSwitch: { label: 'Language', other: 'Suomeksi', otherShort: 'FI' },
@@ -18,7 +18,7 @@ export const en: Strings = {
   hero: {
     hello: 'Hei, I’m',
     role: 'Software & Systems Engineer',
-    lead: 'I study IT engineering in Oulu and graduate in May 2027. I’ve worked on web and mobile apps, backend services and IoT projects, and I’ve tracked down problems in a live production system. I like understanding how a whole system fits together, not just my own part of it.',
+    lead: 'I study IT engineering in Oulu and graduate in May 2027. I’ve worked on web and mobile apps, backend services and IoT projects. I enjoy figuring out how things work, seeing the bigger picture and turning what I learn into something practical.',
     status: 'Looking for junior roles and traineeships · Oulu, Finland',
     sayHello: 'Get in touch',
     avatarAlt: 'Illustration of Suheda waving',
@@ -51,6 +51,7 @@ export const en: Strings = {
     intro: 'Both combine hardware, data and software, so they show how I approach a problem from start to finish.',
     problem: 'Problem',
     built: 'What I built',
+    builtTeam: 'What the team built',
     stack: 'Stack',
     result: 'Result',
     role: 'My role',
@@ -196,6 +197,25 @@ export const enProjects: Record<string, ProjectText> = {
       'I designed the Qt/QML interface components and visualizations',
     ],
     result: 'Finalist at Qtathon 2025: top 10 of about 200 teams.',
+  },
+  'privacy-inspector': {
+    tagline: 'AI-assisted privacy scanning tool',
+    context: 'Team project (4 students) · January–February 2026',
+    summary:
+      'A tool that scans a computer’s app data and websites for personal and tracking data. It then uses AI to rate the privacy risks and suggest what to do about them.',
+    teamBuilt: true,
+    built: [
+      'A scanner for Windows app data folders (JSON, text and SQLite files) that detects personal data such as email addresses and phone numbers',
+      'A website scanner that finds tracking scripts, cookies and data collection',
+      'AI analysis with Google Gemini that classifies the findings, rates their risk and suggests fixes',
+      'A FastAPI backend and a React/TypeScript web interface for the results',
+    ],
+    role: [
+      'Set up the FastAPI backend and its API documentation (Swagger)',
+      'Built the AI analysis service with Gemini, including the prompts and the risk recommendations',
+      'Connected the desktop and website scanners to the AI analysis, and helped build the website scanner',
+      'Connected the React frontend to the scanning APIs',
+    ],
   },
   'x-it': {
     tagline: 'Escape room platform',

@@ -13,7 +13,7 @@ html {
 }
 
 @media (max-width: 899px) {
-  html {
+  :root:not(.js) {
     scroll-padding-top: 112px;
   }
 }
@@ -422,14 +422,19 @@ main:focus {
   }
 }
 
+.menu-toggle {
+  display: none;
+}
+
+/* Small screens without JavaScript: the nav is a second row that scrolls sideways. */
 @media (max-width: 899px) {
-  .header-inner {
+  :root:not(.js) .header-inner {
     grid-template-columns: 1fr auto;
     row-gap: 0;
     padding-top: var(--sp-2);
   }
 
-  .site-nav {
+  :root:not(.js) .site-nav {
     grid-column: 1 / -1;
     grid-row: 2;
     overflow-x: auto;
@@ -438,20 +443,89 @@ main:focus {
     padding-bottom: var(--sp-2);
   }
 
-  .site-nav ul {
+  :root:not(.js) .site-nav ul {
     justify-content: flex-start;
     width: max-content;
   }
 
-  .site-nav a {
+  :root:not(.js) .site-nav a {
     font-size: 0.9375rem;
     padding: var(--sp-2) 0.6rem;
   }
-}
 
-@media (max-width: 559px) {
-  .header-cv {
+  /* Small screens with JavaScript: a menu button opens the nav as a panel. */
+  .js .header-inner {
+    grid-template-columns: 1fr auto auto;
+    gap: var(--sp-2);
+  }
+
+  .js .brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .js .header-actions {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .js .menu-toggle {
+    display: inline-grid;
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .menu-toggle:hover {
+    transform: none;
+  }
+
+  .menu-toggle .icon-close,
+  .menu-toggle[aria-expanded='true'] .icon-menu {
     display: none;
+  }
+
+  .menu-toggle[aria-expanded='true'] .icon-close {
+    display: block;
+  }
+
+  .js .site-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 16px 24px -16px color-mix(in srgb, var(--ink) 25%, transparent);
+    padding: var(--sp-2) var(--sp-4) var(--sp-4);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition:
+      opacity 0.2s var(--ease),
+      transform 0.2s var(--ease),
+      visibility 0s linear 0.2s;
+  }
+
+  .js .site-header.is-open .site-nav {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity 0.2s var(--ease),
+      transform 0.2s var(--ease);
+  }
+
+  .js .site-nav ul {
+    flex-direction: column;
+    gap: var(--sp-1);
+    max-width: 560px;
+    margin-inline: auto;
+  }
+
+  .js .site-nav a {
+    padding: 0.75rem var(--sp-4);
+    font-size: 1.0625rem;
+    border-radius: var(--r-md);
   }
 }
 

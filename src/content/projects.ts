@@ -21,8 +21,7 @@ export const projectBases: ProjectBase[] = [
       'FMI Open Data API',
     ],
     links: [{ type: 'github', url: 'https://github.com/Seraj-Shekh/Argus' }],
-    // TODO(Suheda): add an Argus screenshot (dashboard or sensor node) and list its key here.
-    images: [],
+    images: ['argus'],
   },
   {
     id: 'helios',
@@ -34,6 +33,25 @@ export const projectBases: ProjectBase[] = [
       { type: 'demo', url: 'https://screenrec.com/share/dga6i08ZjX' },
     ],
     images: ['helios', 'helios2'],
+  },
+  {
+    id: 'privacy-inspector',
+    title: 'Privacy Inspector',
+    stack: [
+      'Python',
+      'FastAPI',
+      'Google Gemini API',
+      'Selenium',
+      'BeautifulSoup',
+      'SQLite',
+      'React',
+      'TypeScript',
+      'Vite',
+      'Tailwind CSS',
+    ],
+    links: [{ type: 'github', url: 'https://github.com/AI-Enhanced-Privacy-Inspection-Tool/privacy-inspector' }],
+    // TODO(Suheda): add a Privacy Inspector screenshot (results view) and list its key here.
+    images: [],
   },
   {
     id: 'x-it',
