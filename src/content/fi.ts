@@ -21,7 +21,7 @@ export const fi: Strings = {
   hero: {
     hello: 'Hei, olen',
     role: 'Ohjelmisto- ja järjestelmäinsinööri',
-    lead: 'Opiskelen tietotekniikkaa Oulussa ja valmistun toukokuussa 2027. Olen tehnyt verkko- ja mobiilisovelluksia, taustajärjestelmiä ja IoT-projekteja. Minusta on kiinnostavaa selvittää, miten asiat toimivat, nähdä kokonaiskuva ja muuttaa oppimani joksikin käytännölliseksi.',
+    lead: 'Opiskelen tietotekniikkaa Oulun ammattikorkeakoulussa (OAMK) ja valmistun toukokuussa 2027. Olen tehnyt verkko- ja mobiilisovelluksia, taustajärjestelmiä ja IoT-projekteja. Minusta on kiinnostavaa selvittää, miten asiat toimivat, nähdä kokonaiskuva ja muuttaa oppimani joksikin käytännölliseksi.',
     status: 'Etsin junioritehtäviä ja harjoittelupaikkoja · Oulu',
     sayHello: 'Ota yhteyttä',
     avatarAlt: 'Piirroskuva Suhedasta vilkuttamassa',
