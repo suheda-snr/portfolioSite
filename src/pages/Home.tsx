@@ -1,7 +1,7 @@
 import avatar320 from '../assets/avatar-320.webp';
 import avatar500 from '../assets/avatar-500.webp';
 import { Chips, MoreLink, ProjectVisual, SectionHead } from '../components/bits';
-import { Download, GitHub, Heart, LinkedIn, Mail } from '../components/Icons';
+import { ArrowRight, Download, GitHub, Heart, LinkedIn, Mail } from '../components/Icons';
 import { getProjects, getStrings, pathFor, site, type Lang, type Project, type Strings } from '../content';
 
 export function Home({ lang }: { lang: Lang }) {
@@ -240,21 +240,18 @@ function Contact({ t }: { t: Strings }) {
             <p>{c.text}</p>
           </div>
           <div className="contact-actions">
-            <div className="email-row">
+            <a className="email-row" href={`mailto:${site.email}`}>
               <Mail className="email-icon" />
-              <a className="email" href={`mailto:${site.email}`}>
-                {site.email}
-              </a>
-              <button
-                type="button"
-                className="btn btn--small btn--ghost"
-                data-copy={site.email}
-                data-copied-label={c.copied}
-                aria-label={`${c.copy} ${c.emailLabel.toLowerCase()}`}
-              >
-                <span data-copy-text="">{c.copy}</span>
-              </button>
-            </div>
+              <span className="email-text">
+                <span className="email-action">{c.write}</span>
+                <span className="email">
+                  {/* Only allow a line break right after the @ */}
+                  {site.email.split('@')[0]}@<wbr />
+                  {site.email.split('@')[1]}
+                </span>
+              </span>
+              <ArrowRight className="email-arrow" />
+            </a>
             <div className="btn-row">
               <a className="btn btn--primary" href={site.linkedin} target="_blank" rel="noopener noreferrer">
                 <LinkedIn />
@@ -269,7 +266,6 @@ function Contact({ t }: { t: Strings }) {
                 {t.cv}
               </a>
             </div>
-            <p className="copy-status" role="status" aria-live="polite" data-copy-status="" />
           </div>
         </div>
       </div>

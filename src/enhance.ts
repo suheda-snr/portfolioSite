@@ -1,5 +1,5 @@
 // The only JavaScript shipped to visitors. The pages are static HTML, so this just
-// adds the interactive bits (theme, copy email, small-screen menu). Everything works (minus these) without JS.
+// adds the interactive bits (theme toggle, small-screen menu). Everything works (minus these) without JS.
 
 const root = document.documentElement;
 const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
@@ -61,38 +61,7 @@ function onClick(event: MouseEvent): void {
       /* private mode: the choice just isn't remembered */
     }
     syncThemeButtons();
-    return;
   }
-
-  const copy = target?.closest<HTMLButtonElement>('[data-copy]');
-  if (copy) {
-    const text = copy.dataset.copy ?? '';
-    const label = copy.querySelector('[data-copy-text]');
-    const status = document.querySelector('[data-copy-status]');
-    const original = label?.textContent ?? '';
-    const done = () => {
-      const copied = copy.dataset.copiedLabel ?? 'Copied';
-      if (label) label.textContent = copied;
-      if (status) status.textContent = `${copied}: ${text}`;
-      window.setTimeout(() => {
-        if (label) label.textContent = original;
-        if (status) status.textContent = '';
-      }, 2000);
-    };
-    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, () => selectEmail(copy));
-    else selectEmail(copy);
-  }
-}
-
-/** Fallback when the clipboard API is unavailable: select the address so it can be copied by hand. */
-function selectEmail(button: Element): void {
-  const email = button.parentElement?.querySelector('.email');
-  if (!email) return;
-  const range = document.createRange();
-  range.selectNodeContents(email);
-  const sel = window.getSelection();
-  sel?.removeAllRanges();
-  sel?.addRange(range);
 }
 
 export function enhance(): void {

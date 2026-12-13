@@ -99,8 +99,7 @@ export interface Strings {
     title: string;
     text: string;
     emailLabel: string;
-    copy: string;
-    copied: string;
+    write: string;
     linkedin: string;
     github: string;
   };
