@@ -47,7 +47,7 @@ export const en: Strings = {
   },
   work: {
     eyebrow: 'Selected work',
-    title: 'Two projects I learned the most from',
+    title: 'Top projects',
     intro: 'Both combine hardware, data and software, so they show how I approach a problem from start to finish.',
     problem: 'Problem',
     built: 'What I built',
