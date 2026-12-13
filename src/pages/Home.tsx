@@ -17,7 +17,7 @@ export function Home({ lang }: { lang: Lang }) {
 
       <section className="section" aria-labelledby="work-title" id="work">
         <div className="container">
-          <SectionHead id="work-title" eyebrow={t.work.eyebrow} title={t.work.title} intro={t.work.intro} />
+          <SectionHead id="work-title" eyebrow={t.work.eyebrow} title={t.work.title} />
           <div className="case-studies">
             {featured.map((p, i) => (
               <CaseStudy key={p.id} project={p} lang={lang} t={t} flip={i % 2 === 1} />

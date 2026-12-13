@@ -53,7 +53,6 @@ export const fi: Strings = {
   work: {
     eyebrow: 'Poimintoja töistäni',
     title: 'Tärkeimmät projektini',
-    intro: 'Molemmissa yhdistyvät laitteisto, data ja ohjelmisto, joten niistä näkee, miten lähden ratkaisemaan ongelmaa alusta loppuun.',
     problem: 'Ongelma',
     built: 'Mitä rakensin',
     builtTeam: 'Mitä tiimi rakensi',

@@ -81,7 +81,6 @@ export interface Strings {
   work: {
     eyebrow: string;
     title: string;
-    intro: string;
     problem: string;
     built: string;
     builtTeam: string;
