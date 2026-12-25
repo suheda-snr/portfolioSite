@@ -42,7 +42,7 @@ export function getMeta(route: Route): PageMeta {
           jobTitle: t.hero.role,
           url: site.url,
           email: `mailto:${site.email}`,
-          address: { '@type': 'PostalAddress', addressLocality: 'Oulu', addressCountry: 'FI' },
+          address: { '@type': 'PostalAddress', addressCountry: 'FI' },
           alumniOf: { '@type': 'CollegeOrUniversity', name: 'Oulu University of Applied Sciences' },
           knowsLanguage: ['en', 'fi', 'tr'],
           sameAs: [site.linkedin, site.github],

@@ -3,6 +3,25 @@ import type { ProjectBase } from './types';
 // Order here is the order on the site. Translated text lives in en.ts / fi.ts.
 export const projectBases: ProjectBase[] = [
   {
+    id: 'elisa-echo',
+    title: 'Elisa Echo',
+    featured: true,
+    stack: [
+      'Python',
+      'FastAPI',
+      'React',
+      'TypeScript',
+      'PostgreSQL',
+      'pgvector',
+      'Google Gemini API',
+      'Slack API',
+      'Docker Compose',
+      'Tailwind CSS',
+    ],
+    links: [{ type: 'github', url: 'https://github.com/suheda-snr/ElisaEcho' }],
+    images: ['elisa-echo', 'elisa-echo2'],
+  },
+  {
     id: 'argus',
     title: 'Argus',
     featured: true,

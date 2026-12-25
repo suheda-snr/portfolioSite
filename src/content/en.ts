@@ -2,12 +2,12 @@ import type { ProjectText, Strings } from './types';
 
 export const en: Strings = {
   meta: {
-    homeTitle: 'Suheda Sener · Software & Systems Engineer in Oulu',
+    homeTitle: 'Suheda Sener · Systems, Software & Applied AI Engineer in Finland',
     homeDescription:
-      'IT engineering student in Oulu, Finland, graduating in May 2027. Experience in software development, IT systems, testing and troubleshooting. Looking for junior roles and traineeships.',
+      'IT engineering student in Finland, graduating in May 2027. Systems engineering, software development and applied AI: production troubleshooting, data integration, IoT and LLM applications. Looking for junior roles and traineeships.',
     projectsTitle: 'Projects · Suheda Sener',
     projectsDescription:
-      'Projects by Suheda Sener, from a bachelor’s thesis and a hackathon final to web, mobile, backend and automation projects.',
+      'Projects by Suheda Sener: an AI knowledge system for network operations, a bachelor’s thesis on forest-fire early warning, a hackathon finalist telemetry system, and web, mobile and automation projects.',
     notFoundTitle: 'Page not found · Suheda Sener',
   },
   nav: { work: 'Work', experience: 'Experience', skills: 'Skills', contact: 'Contact', projects: 'Projects', mainLabel: 'Main', menu: 'Menu' },
@@ -17,9 +17,9 @@ export const en: Strings = {
   cv: 'Download CV',
   hero: {
     hello: 'Hei, I’m',
-    role: 'Software & Systems Engineer',
-    lead: 'I’m studying IT engineering at OAMK in Oulu and will graduate in May 2027. I’ve worked on web and mobile apps, backend services and IoT projects. I enjoy figuring out how things work, seeing the bigger picture and turning what I learn into something practical.',
-    status: 'Looking for junior roles and traineeships · Oulu, Finland',
+    role: 'Systems, Software & Applied AI Engineer',
+    lead: 'I’m studying IT engineering at OAMK (Oulu University of Applied Sciences) and will graduate in May 2027. I work across systems, software and applied AI — production troubleshooting, backend services and data integration, IoT sensor systems, and LLM-powered applications. I enjoy figuring out how the parts of a system work together and turning that into something practical.',
+    status: 'Looking for junior roles and traineeships · Finland',
     sayHello: 'Get in touch',
     avatarAlt: 'Illustration of Suheda waving',
   },
@@ -29,7 +29,7 @@ export const en: Strings = {
     paragraphs: [
       'I like working on the parts of a system that have to work together: hardware and sensors, the data they produce, the services that process it, and the screens people actually use. Most of my projects have touched several of these at once.',
       'I started out studying metallurgical engineering. I switched to IT when I noticed I could spend hours solving problems and building small tools without noticing the time pass. During my studies I also took part in a cross-university Erasmus+ project in the Netherlands.',
-      'Right now I’m looking for a junior role or traineeship in Finland. I’m interested in software development, IT systems, testing and QA, integrations and technical support, and I’m happy to learn whatever the job needs.',
+      'Right now I’m looking for a junior role or traineeship in Finland. I’m interested in systems engineering, AI engineering, software development, data and integrations, testing and QA — roles where I can work across interfaces, services, data and infrastructure.',
     ],
     educationLabel: 'Education',
     degree: 'Bachelor of Engineering in Information Technologies',
@@ -37,11 +37,11 @@ export const en: Strings = {
     graduation: 'Graduating May 2027',
     gpa: 'GPA 4.97 / 5',
     basedLabel: 'Based in',
-    based: 'Oulu, Finland',
+    based: 'Finland',
     languagesLabel: 'Languages',
     languages: [
       { name: 'English', level: 'fluent' },
-      { name: 'Finnish', level: 'intermediate (B1)' },
+      { name: 'Finnish', level: 'B1 (YKI intermediate, grade 3 in all subtests)' },
       { name: 'Turkish', level: 'native' },
     ],
   },
@@ -64,34 +64,34 @@ export const en: Strings = {
     title: 'Where I’ve worked',
     jobs: [
       {
-        role: 'Trainee',
+        role: 'Software Engineering Trainee',
         company: 'Haltian Oy',
         period: 'Feb 2026 – Apr 2026',
         start: '2026-02',
         end: '2026-04',
         description:
-          'Investigated recurring Nextcloud backup failures in a production environment and traced them to their root causes. Worked with the team to evaluate possible fixes, weighing reliability and the impact on production.',
-        tags: ['Nextcloud', 'Troubleshooting', 'Production systems'],
+          'Investigated recurring Nextcloud backup failures in a Docker-based production environment and traced them to their root causes. Evaluated remediation options with the team, weighing reliability, operational risk and production impact. Systems-engineering work: root-cause analysis and production operations.',
+        tags: ['Docker', 'Linux', 'Nextcloud', 'Troubleshooting', 'Production systems'],
       },
       {
-        role: 'Full-Stack Developer Intern',
+        role: 'Software Engineer (Internship)',
         company: 'Wasala Oy',
         period: 'Jan 2026 – Apr 2026',
         start: '2026-01',
         end: '2026-04',
         description:
-          'Developed backend functionality for Autotori, a vehicle listing aggregator, with Node.js and Express: data ingestion, normalization and REST APIs. Also implemented search, filtering and AI-assisted features in the React/Vite app as part of a Scrum team.',
-        tags: ['Node.js', 'Express', 'REST APIs', 'React', 'Vite', 'Scrum'],
+          'Built backend services and data-integration workflows for Autotori, a vehicle-listing aggregator: provider data import and normalisation, Node.js/Express services and REST APIs. Also implemented search, filtering and AI-assisted features in the React/Vite frontend as part of a Scrum team — software engineering combined with data-system design and API architecture.',
+        tags: ['Node.js', 'Express', 'REST APIs', 'Data integration', 'React', 'Scrum'],
       },
       {
-        role: 'Full-Stack Developer Intern',
+        role: 'Software Engineer Intern',
         company: 'The Zimba Company Oy',
         period: 'Oct 2025 – Jan 2026',
         start: '2025-10',
         end: '2026-01',
         description:
-          'Developed features for cross-platform React Native apps, including functionality that uses large language models (LLMs), in an agile team.',
-        tags: ['React Native', 'LLM integration', 'Agile'],
+          'Built features for cross-platform React Native applications in an agile team, including LLM-powered functionality integrated into mobile user experiences — mobile software engineering combined with applied AI product development.',
+        tags: ['React Native', 'TypeScript', 'LLM integration', 'Applied AI', 'Agile'],
       },
     ],
   },
@@ -99,28 +99,31 @@ export const en: Strings = {
     eyebrow: 'Skills',
     title: 'Skills and tools',
     groups: [
-      { title: 'Systems & IoT', items: ['MQTT', 'ESP32', 'Real-time telemetry', 'Simulation', 'Linux', 'Wireshark'] },
+      { title: 'Systems & IoT', items: ['MQTT', 'ESP32', 'Real-time telemetry', 'Simulation', 'Linux', 'Docker', 'Wireshark', 'Production troubleshooting'] },
       {
         title: 'Testing & DevOps',
-        items: ['Automated & integration testing', 'Postman', 'Puppeteer', 'CI/CD', 'GitHub Actions', 'Git'],
+        items: ['Automated & integration testing', 'pytest', 'Postman', 'Puppeteer', 'CI/CD', 'GitHub Actions', 'Git'],
       },
       { title: 'Programming', items: ['Python', 'JavaScript', 'TypeScript', 'Java', 'Kotlin'] },
       {
         title: 'Backend & Data',
-        items: ['Node.js', 'Express', 'FastAPI', 'Spring Boot', 'REST APIs', 'PostgreSQL', 'MySQL', 'MongoDB'],
+        items: ['Node.js', 'Express', 'FastAPI', 'Spring Boot', 'REST APIs', 'PostgreSQL', 'pgvector', 'MySQL', 'MongoDB', 'Data pipelines'],
       },
       { title: 'Frontend', items: ['React', 'React Native', 'Next.js', 'Qt/QML', 'Tailwind CSS', 'Figma'] },
       {
-        title: 'Cloud, AI & ML',
+        title: 'Applied AI, ML & Cloud',
         items: [
+          'LLM integration',
+          'Gemini & OpenAI APIs',
+          'RAG / hybrid retrieval',
+          'Embeddings (pgvector)',
+          'Prompt design',
+          'Machine learning (Random Forest)',
+          'Anomaly detection',
+          'AI-assisted development',
           'Azure',
           'Render',
           'Cloudflare',
-          'Machine learning (Random Forest)',
-          'Anomaly detection',
-          'LLM integration',
-          'Prompt design',
-          'AI-assisted development',
         ],
       },
     ],
@@ -128,7 +131,7 @@ export const en: Strings = {
   contact: {
     eyebrow: 'Contact',
     title: 'Get in touch',
-    text: 'If you’re hiring a junior or trainee for software development, IT systems, testing or support, or you’d just like to talk about a project, I’d be glad to hear from you. You can email me or send a message on LinkedIn.',
+    text: 'If you’re hiring a junior or trainee for systems engineering, AI, software development, data/integrations or testing, or you’d just like to talk about a project, I’d be glad to hear from you. You can email me or send a message on LinkedIn.',
     emailLabel: 'Email',
     write: 'Send me an email',
     linkedin: 'LinkedIn',
@@ -136,7 +139,7 @@ export const en: Strings = {
   },
   projectsPage: {
     title: 'Projects',
-    intro: 'My bachelor’s thesis, a hackathon final, and the school, team and personal projects I’ve worked on along the way.',
+    intro: 'An AI hackathon prototype, my bachelor’s thesis, a hackathon-finalist telemetry system, and the school, team and personal projects I’ve worked on along the way.',
   },
   detail: {
     back: 'All projects',
@@ -155,6 +158,26 @@ export const en: Strings = {
 };
 
 export const enProjects: Record<string, ProjectText> = {
+  'elisa-echo': {
+    tagline: 'AI knowledge system for network operations',
+    context: 'Since AI Hackathon 2026 · Elisa challenge prototype · team project',
+    summary:
+      'A prototype that captures operational knowledge from the chat threads network engineers already have, and turns it into evidence-backed records that can be searched, trusted and reused during troubleshooting.',
+    problem:
+      'Much of what keeps a network running is never written down. A fix is shared in a chat thread, it works, the thread scrolls away, and the next engineer with the same symptom starts from scratch. Monitoring shows that a link failed, not why.',
+    teamBuilt: true,
+    built: [
+      'Knowledge discovery from Slack threads (Socket Mode): detects threads holding operational knowledge and extracts structured records where every claim points back to its source messages',
+      'Entity linking and validity periods: records are bound to the network entities they concern (node, unit class, site, event) and carry how long the knowledge stays valid',
+      'Hybrid retrieval over PostgreSQL with pgvector embeddings, so a search for a new node can surface a confirmed fix from a similar unit even when the node was never mentioned before',
+      'Google Gemini extraction and evidence validation, with related cases grouped and conflicts shown side by side',
+      'Guided troubleshooting: evidence-backed decision trees with saved sessions, back-tracking, notes and “Did it work?” outcome feedback',
+      'React 19/TypeScript frontend and FastAPI backend, containerised with Docker Compose; 343 backend tests passing in the last full run',
+    ],
+    // TODO(Suheda): team project. Add your own part as `role: ['…']` (and team size in `context` if you like).
+    result:
+      'Working prototype built for the Elisa challenge at Since AI Hackathon 2026 in Turku, with a tested backend (343 tests) and documented limitations — no production access control or expert approval workflow yet.',
+  },
   argus: {
     tagline: 'Forest fire early-warning system',
     context: 'Bachelor’s thesis, 2026 · co-authored with Seraj Shekh',
