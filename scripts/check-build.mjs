@@ -16,11 +16,13 @@ function htmlFiles(dir) {
 }
 
 const expectations = {
-  'index.html': ['Suheda Sener', 'Software &amp; Systems Engineer', 'Haltian Oy', 'Argus', 'HELIOS', 'GPA 4.97 / 5'],
-  'fi/index.html': ['Ohjelmisto- ja järjestelmäinsinööri', 'Haltian Oy', 'Oulun ammattikorkeakoulu'],
+  'index.html': ['Suheda Sener', 'Systems, Software &amp; Applied AI Engineer', 'Elisa Echo', 'Software Engineering Trainee', 'Argus', 'HELIOS', 'GPA 4.97 / 5', 'YKI'],
+  'fi/index.html': ['Järjestelmä-, ohjelmisto- ja tekoälyinsinööri', 'Elisa Echo', 'Ohjelmistotekniikan harjoittelija', 'Oulun ammattikorkeakoulu'],
   'projects/index.html': ['NordFlix', 'Tastopia', 'Duunitori Job Scraper', 'Privacy Inspector'],
   'projects/privacy-inspector/index.html': ['What the team built', 'Google Gemini API'],
   'projects/helios/index.html': ['Qtathon 2025', 'MQTT'],
+  'projects/elisa-echo/index.html': ['Since AI Hackathon 2026', 'What the team built', 'pgvector', 'github.com/suheda-snr/ElisaEcho'],
+  'fi/projects/elisa-echo/index.html': ['Elisa-haasteen prototyyppi', 'Mitä tiimi rakensi'],
 };
 
 const titles = new Map();
